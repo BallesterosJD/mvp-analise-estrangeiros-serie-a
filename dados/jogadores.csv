@@ -1,0 +1,1067 @@
+player_id,name,country_of_birth,country_of_citizenship,date_of_birth,position,sub_position
+10471,Luiz Gustavo,Brazil,Brazil,1987-07-23 00:00:00,Midfield,Defensive Midfield
+22415,Fábio,Brazil,Brazil,1980-09-30 00:00:00,Goalkeeper,Goalkeeper
+29091,Nenê,Brazil,Brazil,1981-07-19 00:00:00,Midfield,Attacking Midfield
+29241,Thiago Silva,Brazil,Brazil,1984-09-22 00:00:00,Defender,Centre-Back
+37647,Dimitri Payet,Réunion,France,1987-03-29 00:00:00,Midfield,Attacking Midfield
+45319,Gabriel Mercado,Argentina,Argentina,1987-03-18 00:00:00,Defender,Centre-Back
+46741,David Luiz,Brazil,Brazil,1987-04-22 00:00:00,Defender,Centre-Back
+47592,Fagner,Brazil,Brazil,1989-06-11 00:00:00,Defender,Right-Back
+50144,Cássio,Brazil,Brazil,1987-06-06 00:00:00,Goalkeeper,Goalkeeper
+51174,Fernando,Brazil,Brazil,1987-07-25 00:00:00,Midfield,Defensive Midfield
+52769,Willian,Brazil,Brazil,1988-08-09 00:00:00,Attack,Left Winger
+52896,Everton Ribeiro,Brazil,Brazil,1989-04-10 00:00:00,Midfield,Attacking Midfield
+53015,Marcelo Lomba,Brazil,Brazil,1986-12-18 00:00:00,Goalkeeper,Goalkeeper
+53058,Renato Augusto,Brazil,Brazil,1988-02-08 00:00:00,Midfield,Central Midfield
+54336,Gabriel Leite,Brazil,Brazil,1987-12-28 00:00:00,Goalkeeper,Goalkeeper
+54590,Germán Cano,Argentina,Argentina,1988-01-02 00:00:00,Attack,Centre-Forward
+55250,Titi,Brazil,Brazil,1988-03-12 00:00:00,Defender,Centre-Back
+66515,Alex Teixeira,Brazil,Brazil,1990-01-06 00:00:00,Midfield,Attacking Midfield
+67144,Léo Vieira,Brazil,Brazil,1990-09-22 00:00:00,Goalkeeper,Goalkeeper
+67920,Ganso,Brazil,Brazil,1989-10-12 00:00:00,Midfield,Attacking Midfield
+68097,Rafael,Brazil,Brazil,1989-06-23 00:00:00,Goalkeeper,Goalkeeper
+68290,Neymar,Brazil,Brazil,1992-02-05 00:00:00,Midfield,Attacking Midfield
+69400,Weverton,Brazil,Brazil,1987-12-13 00:00:00,Goalkeeper,Goalkeeper
+72441,Rafael Tolói,Brazil,Italy,1990-10-10 00:00:00,Defender,Centre-Back
+72772,Josué,Portugal,Portugal,1990-09-17 00:00:00,Midfield,Attacking Midfield
+73741,Souza,Brazil,Brazil,1989-02-11 00:00:00,Midfield,Defensive Midfield
+74758,Marinho,Brazil,Brazil,1990-05-29 00:00:00,Attack,Right Winger
+75080,Alan Ruschel,Brazil,Brazil,1989-08-23 00:00:00,Defender,Left-Back
+75435,Marcos Rocha,Brazil,Brazil,1988-12-11 00:00:00,Defender,Right-Back
+75471,Yannick Bolasie,France,DR Congo,1989-05-24 00:00:00,Attack,Centre-Forward
+75942,Tomás Rincón,Venezuela,Venezuela,1988-01-13 00:00:00,Midfield,Defensive Midfield
+76191,Osvaldo,Brazil,Brazil,1987-04-11 00:00:00,Attack,Right Winger
+77100,Lucas Moura,Brazil,Brazil,1992-08-13 00:00:00,Attack,Right Winger
+79242,Gabriel,Brazil,Brazil,1992-09-27 00:00:00,Goalkeeper,Goalkeeper
+79960,Alex Sandro,Brazil,Brazil,1991-01-26 00:00:00,Defender,Left-Back
+80444,Philippe Coutinho,Brazil,Brazil,1992-06-12 00:00:00,Midfield,Attacking Midfield
+80562,Hulk,Brazil,Brazil,1986-07-25 00:00:00,Attack,Centre-Forward
+84695,Maicon,Brazil,Brazil,1988-09-14 00:00:00,Defender,Centre-Back
+85314,Oscar,Brazil,Brazil,1991-09-09 00:00:00,Midfield,Attacking Midfield
+93243,Rafael Santos,Brazil,Brazil,1989-03-14 00:00:00,Goalkeeper,Goalkeeper
+95732,Martin Braithwaite,Denmark,Denmark,1991-06-05 00:00:00,Attack,Centre-Forward
+99439,Danilo Fernandes,Brazil,Brazil,1988-04-03 00:00:00,Goalkeeper,Goalkeeper
+101469,Gil,Brazil,Brazil,1987-06-12 00:00:00,Defender,Centre-Back
+101506,Aderlan,Brazil,Brazil,1990-08-18 00:00:00,Defender,Right-Back
+102017,Jorginho,Brazil,Italy,1991-12-20 00:00:00,Midfield,Defensive Midfield
+102574,Jean Carlos,Brazil,Brazil,1992-02-15 00:00:00,Midfield,Attacking Midfield
+103381,Tiquinho Soares,Brazil,Brazil,1991-01-17 00:00:00,Attack,Centre-Forward
+104505,Alan Patrick,Brazil,Brazil,1991-05-13 00:00:00,Midfield,Attacking Midfield
+106032,Everson,Brazil,Brazil,1990-07-22 00:00:00,Goalkeeper,Goalkeeper
+106281,Vina,Brazil,Brazil,1991-04-15 00:00:00,Midfield,Attacking Midfield
+110078,Eduardo,Brazil,Brazil,1989-10-17 00:00:00,Midfield,Attacking Midfield
+111819,Neto,Brazil,Brazil,1989-07-19 00:00:00,Goalkeeper,Goalkeeper
+112465,Sérgio Oliveira,Portugal,Portugal,1992-06-02 00:00:00,Midfield,Central Midfield
+112988,Cédric Soares,Germany,Portugal,1991-08-31 00:00:00,Defender,Right-Back
+113586,Manoel,Brazil,Brazil,1990-02-26 00:00:00,Defender,Centre-Back
+114937,Dudu,Brazil,Brazil,1992-01-07 00:00:00,Attack,Left Winger
+119333,Gustavo Cuéllar,Colombia,Colombia,1992-10-14 00:00:00,Midfield,Defensive Midfield
+119434,Rodrigo Moledo,Brazil,Brazil,1987-10-27 00:00:00,Defender,Centre-Back
+120443,Santiago Arias,Colombia,Colombia,1992-01-13 00:00:00,Defender,Right-Back
+121986,Lucas Sasha,Brazil,Brazil,1990-03-01 00:00:00,Midfield,Defensive Midfield
+122155,Willian José,Brazil,Brazil,1991-11-23 00:00:00,Attack,Centre-Forward
+123349,Zakaria Labyad,Netherlands,Morocco,1993-03-09 00:00:00,Midfield,Attacking Midfield
+125513,Giovanni Augusto,Brazil,Brazil,1989-09-05 00:00:00,Midfield,Attacking Midfield
+126239,Christian Ortíz,Argentina,Argentina,1992-08-20 00:00:00,Midfield,Attacking Midfield
+126422,Allan,Brazil,Brazil,1991-01-08 00:00:00,Midfield,Defensive Midfield
+131101,Stiven Mendoza,Colombia,Colombia,1992-06-27 00:00:00,Attack,Left Winger
+135057,André Carrillo,Peru,Peru,1991-06-14 00:00:00,Midfield,Central Midfield
+135617,Thiago Mendes,Brazil,Brazil,1992-03-15 00:00:00,Midfield,Defensive Midfield
+137745,Marçal,Brazil,Brazil,1989-02-19 00:00:00,Defender,Left-Back
+139503,Enner Valencia,Ecuador,Ecuador,1989-11-04 00:00:00,Attack,Centre-Forward
+139607,Guilherme,Brazil,Brazil,1991-05-21 00:00:00,Midfield,Attacking Midfield
+139867,Robert Arboleda,Ecuador,Ecuador,1991-10-22 00:00:00,Defender,Centre-Back
+140811,Santos,Brazil,Brazil,1990-03-17 00:00:00,Goalkeeper,Goalkeeper
+141660,Jesse Lingard,England,England,1992-12-15 00:00:00,Midfield,Attacking Midfield
+143855,Thomazella,Brazil,Brazil,1990-08-15 00:00:00,Goalkeeper,Goalkeeper
+145400,Walter Kannemann,Argentina,Argentina,1991-03-14 00:00:00,Defender,Centre-Back
+145573,Richardson,Brazil,Brazil,1991-08-17 00:00:00,Midfield,Defensive Midfield
+145707,Danilo,Brazil,Brazil,1991-07-15 00:00:00,Defender,Centre-Back
+147361,Mayke,Brazil,Brazil,1992-11-10 00:00:00,Defender,Right-Back
+147410,Raúl Cáceres,Paraguay,Paraguay,1991-09-18 00:00:00,Defender,Right-Back
+148231,Lucas Mugni,Argentina,Argentina,1992-01-12 00:00:00,Midfield,Attacking Midfield
+148765,Pablo,Brazil,Brazil,1992-06-23 00:00:00,Attack,Centre-Forward
+148928,Saúl Ñíguez,Spain,Spain,1994-11-21 00:00:00,Midfield,Central Midfield
+149498,Gabriel Paulista,Brazil,Brazil,1990-11-26 00:00:00,Defender,Centre-Back
+149752,Vitor Hugo,Brazil,Brazil,1991-05-20 00:00:00,Defender,Centre-Back
+159372,Felipe Anderson,Brazil,Brazil,1993-04-15 00:00:00,Attack,Left Winger
+159893,Richard Costa,Brazil,Brazil,1991-03-01 00:00:00,Goalkeeper,Goalkeeper
+160188,Marcão,Brazil,Brazil,1992-03-06 00:00:00,Goalkeeper,Goalkeeper
+162807,Juan Martín Lucero,Argentina,Argentina,1991-10-10 00:00:00,Attack,Centre-Forward
+162812,Cauly,Brazil,Brazil,1995-09-15 00:00:00,Midfield,Attacking Midfield
+162883,Eduardo Sasha,Brazil,Brazil,1992-02-24 00:00:00,Attack,Centre-Forward
+164013,Gilberto,Brazil,Brazil,1989-06-05 00:00:00,Attack,Centre-Forward
+166032,Marllon,Brazil,Brazil,1992-04-16 00:00:00,Defender,Centre-Back
+167291,Gabriel Pires,Brazil,Brazil,1993-09-18 00:00:00,Midfield,Defensive Midfield
+167724,Diogo Barbosa,Brazil,Brazil,1992-08-17 00:00:00,Defender,Left-Back
+167850,Memphis Depay,Netherlands,Netherlands,1994-02-13 00:00:00,Attack,Centre-Forward
+169052,Edenilson,Brazil,Brazil,1989-12-18 00:00:00,Midfield,Central Midfield
+174570,Gabriel,Brazil,Brazil,1990-01-06 00:00:00,Midfield,Attacking Midfield
+175169,Bernard,Brazil,Brazil,1992-09-08 00:00:00,Attack,Left Winger
+175383,Helton Leite,Brazil,Brazil,1990-11-02 00:00:00,Goalkeeper,Goalkeeper
+175792,André Ramalho,Brazil,Brazil,1992-02-16 00:00:00,Defender,Centre-Back
+176140,Rodrigo Ely,Brazil,Brazil,1993-11-03 00:00:00,Defender,Centre-Back
+178400,Wilker Ángel,Venezuela,Venezuela,1993-03-18 00:00:00,Defender,Centre-Back
+181547,Gonçalo Paciência,Portugal,Portugal,1994-08-01 00:00:00,Attack,Centre-Forward
+185246,Daniel Giraldo,Colombia,Colombia,1992-07-01 00:00:00,Midfield,Defensive Midfield
+188862,Guillermo Varela,Uruguay,Uruguay,1993-03-24 00:00:00,Defender,Right-Back
+193925,Romarinho,Brazil,Brazil,1990-12-12 00:00:00,Attack,Centre-Forward
+195810,Bastos,Angola,Angola,1991-03-27 00:00:00,Defender,Centre-Back
+195882,Gonzalo Mastriani,Uruguay,Uruguay,1993-04-28 00:00:00,Attack,Centre-Forward
+198250,Samuel Xavier,Brazil,Brazil,1990-06-06 00:00:00,Defender,Right-Back
+198859,João Schmidt,Brazil,Brazil,1993-05-19 00:00:00,Midfield,Defensive Midfield
+203394,Andreas Pereira,Belgium,Brazil,1996-01-01 00:00:00,Midfield,Central Midfield
+203822,Ruan Carneiro,Brazil,Brazil,1990-03-28 00:00:00,Goalkeeper,Goalkeeper
+205041,Everaldo,Brazil,Brazil,1991-07-05 00:00:00,Attack,Centre-Forward
+205179,Jádson,Brazil,Brazil,1993-08-30 00:00:00,Midfield,Central Midfield
+207446,Antônio Carlos,Brazil,Brazil,1993-03-07 00:00:00,Defender,Centre-Back
+208681,Gustavo Henrique,Brazil,Brazil,1993-03-24 00:00:00,Defender,Centre-Back
+210747,Willian Arão,Brazil,Brazil,1992-03-12 00:00:00,Midfield,Defensive Midfield
+212209,Renê,Brazil,Brazil,1992-09-14 00:00:00,Defender,Left-Back
+213368,Pedro Henrique,Brazil,Brazil,1990-06-16 00:00:00,Attack,Right Winger
+213605,Vitinho,Brazil,Brazil,1993-10-09 00:00:00,Attack,Left Winger
+213606,Gabriel,Brazil,Brazil,1992-07-10 00:00:00,Midfield,Defensive Midfield
+213841,Matheus Dória,Brazil,Brazil,1994-11-08 00:00:00,Defender,Centre-Back
+214701,Bruno,Brazil,Brazil,1994-03-16 00:00:00,Goalkeeper,Goalkeeper
+215390,Gustavo Gómez,Paraguay,Paraguay,1993-05-06 00:00:00,Defender,Centre-Back
+215616,Erick Pulgar,Chile,Chile,1994-01-15 00:00:00,Midfield,Defensive Midfield
+215915,Igor Coronado,Brazil,Italy,1992-08-18 00:00:00,Midfield,Attacking Midfield
+217228,Jean Meneses,Chile,Chile,1993-03-16 00:00:00,Attack,Left Winger
+217886,Óscar Romero,Paraguay,Paraguay,1992-07-04 00:00:00,Midfield,Attacking Midfield
+218118,Lucas Silva,Brazil,Brazil,1993-02-16 00:00:00,Midfield,Defensive Midfield
+219835,Alex Santana,Brazil,Brazil,1995-05-13 00:00:00,Midfield,Central Midfield
+220647,Pol Fernández,Argentina,Argentina,1991-10-11 00:00:00,Midfield,Central Midfield
+223560,Luciano,Brazil,Brazil,1993-05-18 00:00:00,Attack,Centre-Forward
+225432,Zé Rafael,Brazil,Brazil,1993-06-16 00:00:00,Midfield,Central Midfield
+225617,Reinaldo,Brazil,Brazil,1989-09-28 00:00:00,Defender,Left-Back
+225984,Matheus Pereira,Brazil,Brazil,1996-05-05 00:00:00,Midfield,Attacking Midfield
+227081,Joaquín Correa,Argentina,Argentina,1994-08-13 00:00:00,Attack,Second Striker
+227671,Tiago Volpi,Brazil,Brazil,1990-12-19 00:00:00,Goalkeeper,Goalkeeper
+228433,Wendell,Brazil,Brazil,1993-07-20 00:00:00,Defender,Left-Back
+229736,Alisson,Brazil,Brazil,1993-06-25 00:00:00,Midfield,Central Midfield
+231614,Gilberto,Brazil,Brazil,1993-03-07 00:00:00,Defender,Right-Back
+232847,Lucas Lima,Brazil,Brazil,1990-07-09 00:00:00,Midfield,Attacking Midfield
+234538,Victor Luís,Brazil,Brazil,1993-06-23 00:00:00,Defender,Left-Back
+236202,Wanderson,Brazil,Brazil,1994-10-07 00:00:00,Attack,Left Winger
+239294,Jair,Brazil,Brazil,1994-08-26 00:00:00,Midfield,Defensive Midfield
+240913,Lucas Villalba,Argentina,Argentina,1994-08-19 00:00:00,Defender,Centre-Back
+242201,Lucas Romero,Argentina,Argentina,1994-04-18 00:00:00,Midfield,Defensive Midfield
+243541,Deyverson,Brazil,Brazil,1991-05-08 00:00:00,Attack,Centre-Forward
+244275,Gabriel Barbosa,Brazil,Brazil,1996-08-30 00:00:00,Attack,Centre-Forward
+248030,Renzo López,Uruguay,Uruguay,1994-04-16 00:00:00,Attack,Centre-Forward
+248410,Giorgian de Arrascaeta,Uruguay,Uruguay,1994-06-01 00:00:00,Midfield,Attacking Midfield
+252900,Willian Oliveira,Brazil,Brazil,1993-05-16 00:00:00,Midfield,Defensive Midfield
+255755,Alex Telles,Brazil,Brazil,1992-12-15 00:00:00,Defender,Left-Back
+258254,Jemerson,Brazil,Brazil,1992-08-24 00:00:00,Defender,Centre-Back
+262262,Ángel Romero,Paraguay,Paraguay,1992-07-04 00:00:00,Attack,Right Winger
+262851,Emanuel Brítez,Argentina,Argentina,1992-03-26 00:00:00,Defender,Centre-Back
+264014,Sergio Rochet,Uruguay,Uruguay,1993-03-23 00:00:00,Goalkeeper,Goalkeeper
+265660,Yago Pikachu,Brazil,Brazil,1992-06-05 00:00:00,Attack,Right Winger
+266070,Gastón Guruceaga,Uruguay,Uruguay,1995-03-15 00:00:00,Goalkeeper,Goalkeeper
+267849,Romarinho,Brazil,Brazil,1994-03-01 00:00:00,Attack,Right Winger
+268506,Fabrizio Angileri,Argentina,Argentina,1994-03-15 00:00:00,Defender,Left-Back
+268642,Renzo Saravia,Argentina,Argentina,1993-06-16 00:00:00,Defender,Right-Back
+269860,Walter,Brazil,Brazil,1987-11-18 00:00:00,Goalkeeper,Goalkeeper
+270188,Lucas Evangelista,Brazil,Brazil,1995-02-06 00:00:00,Midfield,Central Midfield
+270420,João Ricardo,Brazil,Brazil,1988-09-06 00:00:00,Goalkeeper,Goalkeeper
+273000,Júnior Alonso,Paraguay,Paraguay,1993-02-09 00:00:00,Defender,Centre-Back
+273438,Danilo Barbosa,Brazil,Brazil,1996-02-28 00:00:00,Midfield,Defensive Midfield
+273442,Tinga,Brazil,Brazil,1993-09-01 00:00:00,Defender,Right-Back
+273738,Héctor Hernández,Spain,Spain,1995-09-14 00:00:00,Attack,Centre-Forward
+275412,João Paulo,Brazil,Brazil,1995-06-29 00:00:00,Goalkeeper,Goalkeeper
+276877,Daniel Borges,Brazil,Brazil,1993-03-23 00:00:00,Defender,Right-Back
+277335,Bruno Henrique,Brazil,Brazil,1989-10-21 00:00:00,Midfield,Central Midfield
+277743,Alex Muralha,Brazil,Brazil,1989-11-10 00:00:00,Goalkeeper,Goalkeeper
+282544,Emiliano Rigoni,Argentina,Argentina,1993-02-04 00:00:00,Attack,Right Winger
+283166,Marcos Felipe,Brazil,Brazil,1996-04-13 00:00:00,Goalkeeper,Goalkeeper
+284727,Jonathan Calleri,Argentina,Argentina,1993-09-23 00:00:00,Attack,Centre-Forward
+285548,Fabián Balbuena,Paraguay,Paraguay,1991-08-23 00:00:00,Defender,Centre-Back
+286772,Vinícius,Brazil,Brazil,1994-03-28 00:00:00,Goalkeeper,Goalkeeper
+288415,Léo Jardim,Brazil,Brazil,1995-03-20 00:00:00,Goalkeeper,Goalkeeper
+288431,Léo Pereira,Brazil,Brazil,1996-01-31 00:00:00,Defender,Centre-Back
+288786,Juan Dinenno,Argentina,Argentina,1994-08-29 00:00:00,Attack,Centre-Forward
+290388,Rafael Ramos,Portugal,Portugal,1995-01-09 00:00:00,Defender,Right-Back
+291963,Fernando Miguel,Brazil,Brazil,1985-02-02 00:00:00,Goalkeeper,Goalkeeper
+292152,Rafael Thyere,Brazil,Brazil,1993-05-17 00:00:00,Defender,Centre-Back
+292731,Danielzinho,Brazil,Brazil,1994-11-04 00:00:00,Midfield,Central Midfield
+294798,Nathan,Brazil,Brazil,1996-03-13 00:00:00,Midfield,Attacking Midfield
+294873,Thiago Maia,Brazil,Brazil,1997-03-23 00:00:00,Midfield,Defensive Midfield
+298410,João Pedro,Portugal,Guinea-Bissau,1996-11-13 00:00:00,Attack,Centre-Forward
+303140,Mauricio Lemos,Uruguay,Uruguay,1995-12-28 00:00:00,Defender,Centre-Back
+309193,Jefferson Savarino,Venezuela,Venezuela,1996-11-11 00:00:00,Midfield,Attacking Midfield
+311182,Kevin Ramírez,Uruguay,Uruguay,1994-04-01 00:00:00,Attack,Left Winger
+312294,Yeferson Soteldo,Venezuela,Venezuela,1997-06-30 00:00:00,Attack,Left Winger
+312314,Otávio,Brazil,Brazil,1994-05-04 00:00:00,Midfield,Defensive Midfield
+312862,Dalbert,Brazil,Brazil,1993-09-08 00:00:00,Defender,Left-Back
+315169,Luciano Acosta,Argentina,Argentina,1994-05-31 00:00:00,Midfield,Attacking Midfield
+321239,Everton,Brazil,Brazil,1996-03-22 00:00:00,Attack,Left Winger
+322843,Leonel Di Plácido,Argentina,Argentina,1994-01-28 00:00:00,Defender,Right-Back
+323452,Zé Welison,Brazil,Brazil,1995-03-11 00:00:00,Midfield,Defensive Midfield
+323740,Aitor Cantalapiedra,Spain,Spain,1996-02-10 00:00:00,Midfield,Attacking Midfield
+323831,Rafael Borré,Colombia,Colombia,1995-09-15 00:00:00,Attack,Centre-Forward
+323850,Zé Marcos,Brazil,Brazil,1998-02-01 00:00:00,Defender,Centre-Back
+323934,Matheus Pereira,Brazil,Brazil,1998-02-25 00:00:00,Midfield,Central Midfield
+323954,Walace,Brazil,Brazil,1995-04-04 00:00:00,Midfield,Defensive Midfield
+329720,Pedro Henrique,Brazil,Brazil,1995-10-02 00:00:00,Defender,Centre-Back
+329738,Reginaldo,Brazil,Brazil,1993-02-22 00:00:00,Defender,Right-Back
+329843,Neto Moura,Brazil,Brazil,1996-08-06 00:00:00,Midfield,Defensive Midfield
+329845,Aylon,Brazil,Brazil,1992-04-07 00:00:00,Attack,Centre-Forward
+330085,Gustavo Scarpa,Brazil,Brazil,1994-01-05 00:00:00,Midfield,Attacking Midfield
+332259,Franco Cristaldo,Argentina,Argentina,1996-08-15 00:00:00,Midfield,Attacking Midfield
+333159,Patrick,Brazil,Brazil,1992-07-29 00:00:00,Midfield,Central Midfield
+334229,Pablo Vegetti,Argentina,Argentina,1988-10-15 00:00:00,Attack,Centre-Forward
+338861,Hyoran,Brazil,Brazil,1993-05-25 00:00:00,Midfield,Attacking Midfield
+340840,Benjamín Kuscevic,Chile,Chile,1996-05-02 00:00:00,Defender,Centre-Back
+341701,Igor Rabello,Brazil,Brazil,1995-04-28 00:00:00,Defender,Centre-Back
+341705,Gerson,Brazil,Brazil,1997-05-20 00:00:00,Midfield,Central Midfield
+341710,William,Brazil,Brazil,1995-04-03 00:00:00,Defender,Right-Back
+342024,João Pedro,Brazil,Brazil,1996-11-15 00:00:00,Defender,Right-Back
+344626,Lucas Crispim,Brazil,Brazil,1994-06-19 00:00:00,Midfield,Attacking Midfield
+344676,Alan Benítez,Paraguay,Paraguay,1994-01-25 00:00:00,Defender,Right-Back
+345084,Jorge,Brazil,Brazil,1996-03-28 00:00:00,Defender,Left-Back
+346065,Keno,Brazil,Brazil,1989-09-10 00:00:00,Attack,Left Winger
+346766,Guilherme Arana,Brazil,Brazil,1997-04-14 00:00:00,Defender,Left-Back
+346922,Thiago Santos,Brazil,Brazil,1989-09-05 00:00:00,Defender,Centre-Back
+346935,Yago Felipe,Brazil,Brazil,1995-02-03 00:00:00,Midfield,Central Midfield
+347913,Luan Peres,Brazil,Brazil,1994-07-19 00:00:00,Defender,Centre-Back
+348354,Tomás Pochettino,Argentina,Argentina,1996-02-01 00:00:00,Midfield,Attacking Midfield
+348769,Marcelo Hermes,Brazil,Brazil,1995-02-01 00:00:00,Defender,Left-Back
+349166,Chico Kim,Brazil,Brazil,1991-05-16 00:00:00,Midfield,Attacking Midfield
+349443,Ricardo Ryller,Brazil,Brazil,1994-02-27 00:00:00,Midfield,Defensive Midfield
+349513,Neris,Brazil,Brazil,1992-06-17 00:00:00,Defender,Centre-Back
+349585,Ayrton Lucas,Brazil,Brazil,1997-06-19 00:00:00,Defender,Left-Back
+350342,Fernando Sobral,Brazil,Brazil,1994-12-17 00:00:00,Midfield,Central Midfield
+351892,Matheus Fernandes,Brazil,Brazil,1998-06-30 00:00:00,Midfield,Defensive Midfield
+352324,Agustín Rossi,Argentina,Argentina,1995-08-21 00:00:00,Goalkeeper,Goalkeeper
+353108,Bruno Henrique,Brazil,Brazil,1990-12-30 00:00:00,Attack,Centre-Forward
+354145,Jorge Carrascal,Colombia,Colombia,1998-05-25 00:00:00,Midfield,Attacking Midfield
+355496,Lucas Cunha,Brazil,Brazil,1997-01-23 00:00:00,Defender,Centre-Back
+358738,Cristian Tassano,Uruguay,Uruguay,1996-07-23 00:00:00,Defender,Centre-Back
+360526,Emmanuel Martínez,Argentina,Argentina,1994-06-04 00:00:00,Midfield,Attacking Midfield
+362667,Mateo Cassierra,Colombia,Colombia,1997-04-13 00:00:00,Attack,Centre-Forward
+362842,Arthur Melo,Brazil,Brazil,1996-08-12 00:00:00,Midfield,Central Midfield
+362844,Pedro Rocha,Brazil,Brazil,1994-10-01 00:00:00,Attack,Centre-Forward
+363173,Carlinhos,Brazil,Brazil,1997-02-12 00:00:00,Attack,Centre-Forward
+363174,Rodrigo Sam,Brazil,Brazil,1995-07-24 00:00:00,Defender,Centre-Back
+363794,Carlos Eduardo,Brazil,Brazil,1996-10-10 00:00:00,Attack,Right Winger
+364257,Ivan,Brazil,Brazil,1997-07-02 00:00:00,Goalkeeper,Goalkeeper
+364261,Tchê Tchê,Brazil,Brazil,1992-08-30 00:00:00,Midfield,Central Midfield
+364972,Marlon Freitas,Brazil,Brazil,1995-03-27 00:00:00,Midfield,Defensive Midfield
+365368,Matheuzinho,Brazil,Brazil,1997-10-18 00:00:00,Midfield,Attacking Midfield
+366450,Iury Castilho,Brazil,Brazil,1995-09-06 00:00:00,Attack,Centre-Forward
+369556,Leonardo Godoy,Argentina,Argentina,1995-04-28 00:00:00,Defender,Right-Back
+371009,Rony,Brazil,Brazil,1995-05-11 00:00:00,Attack,Centre-Forward
+371025,Ramon Menezes,Brazil,Brazil,1995-05-03 00:00:00,Defender,Centre-Back
+371247,Gabriel Brazão,Brazil,Brazil,2000-10-05 00:00:00,Goalkeeper,Goalkeeper
+371250,Edu Ribeiro,Brazil,Brazil,2000-06-16 00:00:00,Defender,Centre-Back
+371256,Tetê,Brazil,Brazil,2000-02-15 00:00:00,Attack,Right Winger
+371968,Clayton,Brazil,Brazil,2000-04-04 00:00:00,Defender,Centre-Back
+371996,Alerrandro,Brazil,Brazil,2000-01-12 00:00:00,Attack,Centre-Forward
+373170,Cristian Pavón,Argentina,Argentina,1996-01-21 00:00:00,Defender,Right-Back
+373174,Dodi,Brazil,Brazil,1996-04-17 00:00:00,Midfield,Defensive Midfield
+373189,David,Brazil,Brazil,1995-10-17 00:00:00,Attack,Left Winger
+373193,Yuri Lara,Brazil,Brazil,1994-04-20 00:00:00,Midfield,Defensive Midfield
+373446,David Duarte,Brazil,Brazil,1995-01-24 00:00:00,Defender,Centre-Back
+374136,Léo Ortiz,Brazil,Brazil,1996-01-03 00:00:00,Defender,Centre-Back
+375690,Éder,Brazil,Brazil,1995-04-05 00:00:00,Defender,Centre-Back
+378189,Lucas Ramon,Brazil,Brazil,1994-03-07 00:00:00,Defender,Right-Back
+378871,Carlos Coronel,Brazil,Paraguay,1996-12-29 00:00:00,Goalkeeper,Goalkeeper
+379369,Giovanny,Brazil,Brazil,1997-09-19 00:00:00,Attack,Left Winger
+379752,Alexander Barboza,Argentina,Argentina,1995-03-16 00:00:00,Defender,Centre-Back
+379807,Lyanco,Brazil,Brazil,1997-02-01 00:00:00,Defender,Centre-Back
+381032,Luizão,Brazil,Brazil,1992-10-09 00:00:00,Defender,Centre-Back
+383638,Juninho,Brazil,Brazil,1995-02-01 00:00:00,Defender,Centre-Back
+385271,Allan,Brazil,Brazil,1997-03-03 00:00:00,Midfield,Defensive Midfield
+387611,Lima,Brazil,Brazil,1996-06-11 00:00:00,Midfield,Attacking Midfield
+387925,Ronaldo,Brazil,Brazil,1996-08-22 00:00:00,Goalkeeper,Goalkeeper
+388519,Kike Saverio,Italy,Ecuador,1999-06-19 00:00:00,Attack,Left Winger
+390368,Vitor Bueno,Brazil,Brazil,1994-09-05 00:00:00,Midfield,Attacking Midfield
+390638,Arthur Cabral,Brazil,Brazil,1998-04-25 00:00:00,Attack,Centre-Forward
+392487,Thaciano,Brazil,Brazil,1995-05-12 00:00:00,Midfield,Attacking Midfield
+392809,Clayson,Brazil,Brazil,1995-03-19 00:00:00,Attack,Left Winger
+397458,Nicolás de la Cruz,Uruguay,Uruguay,1997-06-01 00:00:00,Midfield,Central Midfield
+400661,Agustín Sant'Anna,Uruguay,Uruguay,1997-09-27 00:00:00,Defender,Right-Back
+400960,Alan Franco,Ecuador,Ecuador,1998-08-21 00:00:00,Midfield,Central Midfield
+401521,Braian Cufré,Argentina,Argentina,1996-12-15 00:00:00,Defender,Left-Back
+401533,Matheusinho,Brazil,Brazil,1998-02-11 00:00:00,Midfield,Attacking Midfield
+402079,Ignacio Ramírez,Uruguay,Uruguay,1997-02-01 00:00:00,Attack,Centre-Forward
+403296,Léo,Brazil,Brazil,1996-03-06 00:00:00,Defender,Centre-Back
+404321,Renato Kayzer,Brazil,Brazil,1996-02-17 00:00:00,Attack,Centre-Forward
+405768,Ronaldo,Brazil,Brazil,1996-10-23 00:00:00,Midfield,Defensive Midfield
+406675,Marlon,Brazil,Brazil,1997-05-20 00:00:00,Defender,Left-Back
+406676,Juninho Capixaba,Brazil,Brazil,1997-07-06 00:00:00,Defender,Left-Back
+406766,Bruno Rodrigues,Brazil,Brazil,1997-03-07 00:00:00,Attack,Left Winger
+408850,Caíque França,Brazil,Brazil,1995-06-03 00:00:00,Goalkeeper,Goalkeeper
+410183,João Basso,Brazil,Brazil,1997-01-13 00:00:00,Defender,Centre-Back
+411662,Lucas Veríssimo,Brazil,Brazil,1995-07-02 00:00:00,Defender,Centre-Back
+412366,Brenner,Brazil,Brazil,2000-01-16 00:00:00,Attack,Centre-Forward
+412367,Weverson,Brazil,Brazil,2000-07-05 00:00:00,Defender,Left-Back
+412372,Lucão,Brazil,Brazil,2001-02-26 00:00:00,Goalkeeper,Goalkeeper
+412594,Paulo Henrique,Brazil,Brazil,1996-07-25 00:00:00,Defender,Right-Back
+412610,Marcelo Rangel,Brazil,Brazil,1988-05-17 00:00:00,Goalkeeper,Goalkeeper
+415666,José Martínez,Venezuela,Venezuela,1994-08-07 00:00:00,Midfield,Defensive Midfield
+415843,Walter Clar,Paraguay,Paraguay,1994-09-27 00:00:00,Defender,Left-Back
+417084,Keiller,Brazil,Brazil,1996-10-29 00:00:00,Goalkeeper,Goalkeeper
+421935,Maycon,Brazil,Brazil,1997-07-15 00:00:00,Midfield,Central Midfield
+423604,Francis Amuzu,Ghana,Ghana,1999-08-23 00:00:00,Attack,Left Winger
+424676,Juninho,Brazil,Brazil,1996-11-21 00:00:00,Attack,Centre-Forward
+425567,Diego Palacios,Ecuador,Ecuador,1999-07-12 00:00:00,Defender,Left-Back
+426324,Christian Rivera,Colombia,Colombia,1996-01-14 00:00:00,Midfield,Defensive Midfield
+428783,Vitão,Brazil,Brazil,2000-02-02 00:00:00,Defender,Centre-Back
+428791,Paulinho,Brazil,Brazil,2000-07-15 00:00:00,Attack,Second Striker
+430339,José Luis Rodríguez,Uruguay,Uruguay,1997-03-14 00:00:00,Defender,Right-Back
+430761,Lucas Fernandes,Brazil,Brazil,1997-09-20 00:00:00,Midfield,Attacking Midfield
+432157,Japa,Brazil,Brazil,2004-01-02 00:00:00,Midfield,Central Midfield
+432164,Igor Jesus,Brazil,Brazil,2001-02-25 00:00:00,Attack,Centre-Forward
+432166,Luan Cândido,Brazil,Brazil,2001-02-02 00:00:00,Defender,Left-Back
+432773,Fabrício Bruno,Brazil,Brazil,1996-02-12 00:00:00,Defender,Centre-Back
+432895,Pedro,Brazil,Brazil,1997-06-20 00:00:00,Attack,Centre-Forward
+432914,John Victor,Brazil,Brazil,1996-02-13 00:00:00,Goalkeeper,Goalkeeper
+432953,Raphael Veiga,Brazil,Brazil,1995-06-19 00:00:00,Midfield,Attacking Midfield
+432959,Perotti,Brazil,Brazil,1997-11-22 00:00:00,Attack,Centre-Forward
+435163,Bruno Pacheco,Brazil,Brazil,1991-12-08 00:00:00,Defender,Left-Back
+435485,Luiz Araújo,Brazil,Brazil,1996-06-02 00:00:00,Attack,Right Winger
+435489,Lucas Kal,Brazil,Brazil,1996-03-16 00:00:00,Midfield,Central Midfield
+436385,Mathías Villasanti,Paraguay,Paraguay,1997-01-24 00:00:00,Midfield,Defensive Midfield
+438202,Bruno Tabata,Brazil,Brazil,1997-03-30 00:00:00,Attack,Right Winger
+438682,Daniel Fuzato,Brazil,Brazil,1997-07-04 00:00:00,Goalkeeper,Goalkeeper
+439072,Matías Viña,Uruguay,Uruguay,1997-11-09 00:00:00,Defender,Left-Back
+440377,Gonzalo Escobar,Argentina,Argentina,1997-03-16 00:00:00,Defender,Left-Back
+440658,Artur,Brazil,Brazil,1998-02-15 00:00:00,Attack,Right Winger
+442258,Nicolas,Brazil,Brazil,1997-02-24 00:00:00,Defender,Left-Back
+442818,Fernandinho,Brazil,Brazil,1997-07-19 00:00:00,Attack,Left Winger
+444523,Lucas Paquetá,Brazil,Brazil,1997-08-27 00:00:00,Midfield,Attacking Midfield
+444920,Guilherme,Brazil,Brazil,1995-04-13 00:00:00,Attack,Left Winger
+445000,Matheus Rossetto,Brazil,Brazil,1996-06-03 00:00:00,Midfield,Central Midfield
+445101,Rodrigues,Brazil,Brazil,1997-10-10 00:00:00,Defender,Centre-Back
+450241,Angelo Preciado,Ecuador,Ecuador,1998-02-18 00:00:00,Defender,Right-Back
+456535,Agustín Rogel,Uruguay,Uruguay,1997-10-17 00:00:00,Defender,Centre-Back
+457533,Agustín Canobbio,Uruguay,Uruguay,1998-10-01 00:00:00,Attack,Right Winger
+458251,Everton Galdino,Brazil,Brazil,1997-03-17 00:00:00,Attack,Right Winger
+458710,Murilo,Brazil,Brazil,1997-03-27 00:00:00,Defender,Centre-Back
+461903,João Silva,Portugal,Portugal,1999-01-14 00:00:00,Defender,Centre-Back
+461937,Nuno Moreira,Portugal,Portugal,1999-06-16 00:00:00,Attack,Right Winger
+462977,Benjamín Garré,Argentina,Argentina,2000-07-11 00:00:00,Attack,Right Winger
+465817,Alan Rodríguez,Uruguay,Uruguay,2000-01-25 00:00:00,Midfield,Central Midfield
+465819,Santiago Rodríguez,Uruguay,Uruguay,2000-01-08 00:00:00,Midfield,Attacking Midfield
+465822,Facundo Torres,Uruguay,Uruguay,2000-04-13 00:00:00,Attack,Right Winger
+466336,Nahuel Ferraresi,Venezuela,Venezuela,1998-11-19 00:00:00,Defender,Centre-Back
+468174,Félix Torres,Ecuador,Ecuador,1997-01-11 00:00:00,Defender,Centre-Back
+468247,Cleiton,Brazil,Brazil,1997-08-19 00:00:00,Goalkeeper,Goalkeeper
+468249,Vitinho,Brazil,Brazil,1999-07-23 00:00:00,Defender,Right-Back
+468301,Marcos Antônio,Brazil,Brazil,2000-06-13 00:00:00,Midfield,Central Midfield
+468302,Lucas Halter,Brazil,Brazil,2000-05-02 00:00:00,Defender,Centre-Back
+468304,Rodrigo Nestor,Brazil,Brazil,2000-08-09 00:00:00,Midfield,Central Midfield
+468332,Rúben Ismael,Portugal,Portugal,1999-03-25 00:00:00,Midfield,Defensive Midfield
+474589,Carlos Cuesta,Colombia,Colombia,1999-03-09 00:00:00,Defender,Centre-Back
+476339,Marcelo Benevenuto,Brazil,Brazil,1996-01-07 00:00:00,Defender,Centre-Back
+476344,Emerson Royal,Brazil,Brazil,1999-01-14 00:00:00,Defender,Right-Back
+476352,Renan Lodi,Brazil,Brazil,1998-04-08 00:00:00,Defender,Left-Back
+480225,Alesson,Brazil,Brazil,1999-02-16 00:00:00,Attack,Left Winger
+480274,Shaylon,Brazil,Brazil,1997-04-27 00:00:00,Midfield,Attacking Midfield
+480686,Gabriel Fuentes,Colombia,Colombia,1997-02-09 00:00:00,Defender,Left-Back
+482144,Michel Araújo,Uruguay,Uruguay,1996-09-28 00:00:00,Attack,Right Winger
+484599,William Klaus,Brazil,Brazil,1994-01-11 00:00:00,Defender,Centre-Back
+484848,Zé Ivaldo,Brazil,Brazil,1997-02-21 00:00:00,Defender,Centre-Back
+486078,Charles,Brazil,Brazil,1996-06-19 00:00:00,Midfield,Defensive Midfield
+489893,Yuri Alberto,Brazil,Brazil,2001-03-18 00:00:00,Attack,Centre-Forward
+490760,Tchamba,Cameroon,Cameroon,1998-07-10 00:00:00,Defender,Centre-Back
+491587,Alexis Duarte,Paraguay,Paraguay,2000-03-12 00:00:00,Defender,Centre-Back
+491599,Antonio Galeano,Paraguay,Paraguay,2000-03-22 00:00:00,Attack,Right Winger
+491701,Fausto Vera,Argentina,Argentina,2000-03-26 00:00:00,Midfield,Defensive Midfield
+491704,Benjamín Rollheiser,Argentina,Argentina,2000-03-24 00:00:00,Attack,Right Winger
+495689,Julián Millán,Colombia,Colombia,1998-03-27 00:00:00,Defender,Centre-Back
+496268,Joaquín Piquerez,Uruguay,Uruguay,1998-08-24 00:00:00,Defender,Left-Back
+498687,Yeison Guzmán,Colombia,Colombia,1998-03-22 00:00:00,Midfield,Attacking Midfield
+503052,Tomás Cuello,Argentina,Argentina,2000-03-05 00:00:00,Attack,Left Winger
+503343,Alan Franco,Argentina,Argentina,1996-10-11 00:00:00,Defender,Centre-Back
+504882,Claudio Spinelli,Argentina,Argentina,1997-01-21 00:00:00,Attack,Centre-Forward
+512344,Jandrei,Brazil,Brazil,1993-03-01 00:00:00,Goalkeeper,Goalkeeper
+512385,Luis Sinisterra,Colombia,Colombia,1999-06-17 00:00:00,Attack,Left Winger
+514120,Adam Bareiro,Paraguay,Paraguay,1996-07-26 00:00:00,Attack,Centre-Forward
+514500,Marcinho,Brazil,Brazil,1995-06-08 00:00:00,Attack,Right Winger
+515068,Lourenço,Brazil,Brazil,1997-09-07 00:00:00,Midfield,Central Midfield
+515638,Erick,Brazil,Brazil,1997-12-10 00:00:00,Attack,Right Winger
+520093,Raul,Brazil,Brazil,1997-07-28 00:00:00,Goalkeeper,Goalkeeper
+520392,Michael,Brazil,Brazil,1996-03-12 00:00:00,Attack,Left Winger
+520468,Iago,Brazil,Brazil,1997-03-23 00:00:00,Defender,Left-Back
+520480,Igor Cariús,Brazil,Brazil,1993-05-01 00:00:00,Defender,Left-Back
+523363,Kaio,Brazil,Brazil,1995-09-18 00:00:00,Defender,Centre-Back
+524446,Kanu,Brazil,Brazil,1997-03-07 00:00:00,Defender,Centre-Back
+525257,Gabriel Justino,Brazil,Brazil,1998-09-17 00:00:00,Attack,Left Winger
+525287,Carlos Vinícius,Brazil,Brazil,1995-03-25 00:00:00,Attack,Centre-Forward
+530737,Richard,Brazil,Brazil,1994-02-18 00:00:00,Midfield,Defensive Midfield
+531674,Rúben Rodrigues,Portugal,Portugal,1996-08-02 00:00:00,Midfield,Attacking Midfield
+534473,Paulinho Paula,Brazil,Brazil,1997-01-08 00:00:00,Midfield,Central Midfield
+537386,Bruno Xavier,Brazil,Brazil,1996-11-27 00:00:00,Midfield,Attacking Midfield
+538230,Bruno Melo,Brazil,Brazil,1992-10-26 00:00:00,Defender,Left-Back
+538810,Chris Ramos,Spain,Spain,1997-01-18 00:00:00,Attack,Centre-Forward
+539135,Léo Andrade,Brazil,Brazil,1998-04-18 00:00:00,Defender,Centre-Back
+539203,André Luis,Brazil,Brazil,1994-03-09 00:00:00,Attack,Centre-Forward
+540458,Enzo Díaz,Argentina,Argentina,1995-12-07 00:00:00,Defender,Left-Back
+540963,Yuri Sena,Brazil,Brazil,2001-01-03 00:00:00,Goalkeeper,Goalkeeper
+542483,Wellington Rato,Brazil,Brazil,1992-06-18 00:00:00,Attack,Right Winger
+542598,Breno Lopes,Brazil,Brazil,1996-01-24 00:00:00,Attack,Left Winger
+543051,Billal Brahimi,France,Algeria,2000-03-14 00:00:00,Attack,Right Winger
+544259,Ademir,Brazil,Brazil,1995-02-16 00:00:00,Attack,Right Winger
+546000,Diego Pituca,Brazil,Brazil,1992-08-15 00:00:00,Midfield,Central Midfield
+546033,Sabino,Brazil,Brazil,1996-10-25 00:00:00,Defender,Centre-Back
+546036,Gregore,Brazil,Brazil,1994-03-02 00:00:00,Midfield,Defensive Midfield
+546172,Nonato,Brazil,Brazil,1998-03-03 00:00:00,Midfield,Central Midfield
+546217,Thiago Couto,Brazil,Brazil,1999-03-26 00:00:00,Goalkeeper,Goalkeeper
+546530,Raniele,Brazil,Brazil,1996-12-31 00:00:00,Midfield,Defensive Midfield
+547443,Pedro Raul,Brazil,Brazil,1996-11-05 00:00:00,Attack,Centre-Forward
+548846,Dieguinho,Brazil,Brazil,1995-03-31 00:00:00,Midfield,Defensive Midfield
+550178,Bruno Tubarão,Brazil,Brazil,1995-03-05 00:00:00,Attack,Right Winger
+550495,Fernando,Brazil,Brazil,1999-03-01 00:00:00,Attack,Centre-Forward
+552240,Igor Vinícius,Brazil,Brazil,1997-04-01 00:00:00,Defender,Right-Back
+552242,Baralhas,Brazil,Brazil,1998-10-10 00:00:00,Midfield,Defensive Midfield
+552549,Matheus Henrique,Brazil,Brazil,1997-12-19 00:00:00,Midfield,Central Midfield
+553459,Igor Gomes,Brazil,Brazil,1999-03-17 00:00:00,Midfield,Attacking Midfield
+555015,Ruan,Brazil,Brazil,1999-06-07 00:00:00,Defender,Centre-Back
+555016,Brenno,Brazil,Brazil,1999-04-01 00:00:00,Goalkeeper,Goalkeeper
+555201,Ygor Vinhas,Brazil,Brazil,1994-04-15 00:00:00,Goalkeeper,Goalkeeper
+555310,Caíque Gonçalves,Brazil,Brazil,1995-10-10 00:00:00,Midfield,Defensive Midfield
+559602,Chico da Costa,Brazil,Brazil,1995-05-05 00:00:00,Attack,Centre-Forward
+563692,Bruno Fuchs,Brazil,Brazil,1999-04-01 00:00:00,Defender,Centre-Back
+563812,Christian Oliva,Uruguay,Uruguay,1996-06-01 00:00:00,Midfield,Defensive Midfield
+564546,Eduardo,Brazil,Brazil,1997-11-28 00:00:00,Defender,Centre-Back
+564919,João Neto,Brazil,Brazil,2003-05-21 00:00:00,Midfield,Central Midfield
+565009,Rodrigo Garro,Argentina,Argentina,1998-01-04 00:00:00,Midfield,Attacking Midfield
+565232,André Silva,Brazil,Brazil,1997-06-03 00:00:00,Attack,Centre-Forward
+570521,Juan Felipe Aguirre,Colombia,Colombia,1996-08-29 00:00:00,Defender,Centre-Back
+570522,Sebastián Gómez,Colombia,Colombia,1996-06-03 00:00:00,Midfield,Central Midfield
+572042,Johan Carbonero,Colombia,Colombia,1999-07-20 00:00:00,Attack,Left Winger
+574765,Praxedes,Brazil,Brazil,2002-02-08 00:00:00,Midfield,Central Midfield
+574901,Hugo Souza,Brazil,Brazil,1999-01-31 00:00:00,Goalkeeper,Goalkeeper
+574904,Luan,Brazil,Brazil,1999-05-14 00:00:00,Midfield,Defensive Midfield
+577407,Ignacio Laquintana,Uruguay,Uruguay,1999-02-01 00:00:00,Attack,Right Winger
+578872,Jean Lucas,Brazil,Brazil,1998-06-22 00:00:00,Midfield,Central Midfield
+580461,Kevin Viveros,Colombia,Colombia,2000-04-26 00:00:00,Attack,Centre-Forward
+583064,Thiaguinho,Brazil,Brazil,1997-04-11 00:00:00,Midfield,Central Midfield
+585747,Juan Portilla,Colombia,Colombia,1998-09-12 00:00:00,Midfield,Central Midfield
+585876,Gabriel Taliari,Brazil,Brazil,1997-04-13 00:00:00,Attack,Centre-Forward
+587786,Felipe Jonatan,Brazil,Brazil,1998-02-15 00:00:00,Defender,Left-Back
+588989,Jhon Arias,Colombia,Colombia,1997-09-21 00:00:00,Attack,Right Winger
+590039,Vitor Eudes,Brazil,Brazil,1998-10-21 00:00:00,Goalkeeper,Goalkeeper
+592340,Willian Machado,Brazil,Brazil,1996-11-13 00:00:00,Defender,Centre-Back
+592344,Guga,Brazil,Brazil,1998-08-29 00:00:00,Defender,Right-Back
+592346,Gabriel Poveda,Brazil,Brazil,1998-07-07 00:00:00,Attack,Centre-Forward
+592347,Júnior Santos,Brazil,Brazil,1994-10-11 00:00:00,Attack,Right Winger
+592363,Nathan Fogaça,Brazil,Brazil,1999-06-09 00:00:00,Attack,Centre-Forward
+592373,Lucas Oliveira,Brazil,Brazil,1996-02-02 00:00:00,Defender,Centre-Back
+592375,Pablo Roberto,Brazil,Brazil,1999-11-14 00:00:00,Midfield,Central Midfield
+592735,Gonzalo Plata,Ecuador,Ecuador,2000-11-01 00:00:00,Attack,Right Winger
+593205,Julimar,Brazil,Brazil,2001-01-25 00:00:00,Attack,Left Winger
+593382,Jacy,Brazil,Brazil,1997-07-11 00:00:00,Defender,Centre-Back
+594006,Marcos Vinícius,Brazil,Brazil,1997-03-26 00:00:00,Defender,Right-Back
+594105,Pedro Augusto,Brazil,Brazil,1997-03-03 00:00:00,Midfield,Central Midfield
+594226,Matheuzinho,Brazil,Brazil,2000-09-08 00:00:00,Defender,Right-Back
+598838,Adonis Frías,Argentina,Argentina,1998-03-17 00:00:00,Defender,Centre-Back
+598974,Anderson,Brazil,Brazil,1998-03-05 00:00:00,Goalkeeper,Goalkeeper
+600549,Zé Ricardo,Brazil,Brazil,1999-02-03 00:00:00,Midfield,Defensive Midfield
+601011,Caio Paulista,Brazil,Brazil,1998-05-11 00:00:00,Defender,Left-Back
+603122,Cacá,Brazil,Brazil,1999-04-25 00:00:00,Defender,Centre-Back
+603423,Mayk,Brazil,Brazil,1999-08-31 00:00:00,Defender,Left-Back
+606716,Pepê,Brazil,Brazil,1998-01-06 00:00:00,Midfield,Central Midfield
+606850,Lucas Braga,Brazil,Brazil,1996-11-10 00:00:00,Attack,Left Winger
+607093,Sávio,Brazil,Brazil,1995-05-26 00:00:00,Defender,Left-Back
+607210,Maílton,Brazil,Brazil,1998-05-31 00:00:00,Defender,Right-Back
+607817,Camutanga,Brazil,Brazil,1993-09-27 00:00:00,Defender,Centre-Back
+608216,Gabriel Menino,Brazil,Brazil,2000-09-29 00:00:00,Midfield,Central Midfield
+608943,Lucas Silva,Brazil,Brazil,1999-08-27 00:00:00,Attack,Right Winger
+610417,Andrew,Brazil,Brazil,2001-07-01 00:00:00,Goalkeeper,Goalkeeper
+611426,Matías Arezo,Uruguay,Uruguay,2002-11-21 00:00:00,Attack,Centre-Forward
+612342,Chico,Brazil,Brazil,1998-09-14 00:00:00,Defender,Centre-Back
+612479,Alef Manga,Brazil,Brazil,1994-11-29 00:00:00,Attack,Left Winger
+613641,Jamerson,Brazil,Brazil,1998-09-09 00:00:00,Defender,Left-Back
+613873,Álvaro Barreal,Argentina,Argentina,2000-08-17 00:00:00,Attack,Left Winger
+614328,Eric Ramires,Brazil,Brazil,2000-08-10 00:00:00,Midfield,Central Midfield
+617687,Matheus Alexandre,Brazil,Brazil,1999-04-07 00:00:00,Defender,Right-Back
+620477,Kaio Jorge,Brazil,Brazil,2002-01-24 00:00:00,Attack,Centre-Forward
+621793,Fabricio Domínguez,Uruguay,Uruguay,1998-06-24 00:00:00,Defender,Right-Back
+624291,Ignácio,Brazil,Brazil,1996-12-01 00:00:00,Defender,Centre-Back
+625333,Rafael Bilu,Brazil,Brazil,1999-04-21 00:00:00,Attack,Right Winger
+625569,Nicolás Acevedo,Uruguay,Uruguay,1999-04-14 00:00:00,Midfield,Defensive Midfield
+626110,João Victor,Brazil,Brazil,1997-09-02 00:00:00,Defender,Centre-Back
+627221,Gabriel Veron,Brazil,Brazil,2002-09-03 00:00:00,Attack,Right Winger
+627226,Reinier,Brazil,Brazil,2002-01-19 00:00:00,Midfield,Attacking Midfield
+627230,Fabinho,Brazil,Brazil,2002-04-09 00:00:00,Midfield,Defensive Midfield
+628750,Juan Pablo Freytes,Argentina,Argentina,2000-01-11 00:00:00,Defender,Centre-Back
+633212,Erick,Brazil,Brazil,1997-11-14 00:00:00,Midfield,Defensive Midfield
+633377,Kaique Rocha,Brazil,Brazil,2001-02-28 00:00:00,Defender,Centre-Back
+633428,José Enamorado,Colombia,Colombia,1999-01-13 00:00:00,Attack,Right Winger
+634139,Hereda,Brazil,Brazil,1998-09-20 00:00:00,Defender,Right-Back
+634737,Matheus Bianqui,Brazil,Brazil,1998-01-31 00:00:00,Midfield,Central Midfield
+636314,Gustavo Silva,Brazil,Brazil,1997-09-07 00:00:00,Attack,Right Winger
+636507,Victor Caetano,Brazil,Brazil,1997-10-19 00:00:00,Defender,Centre-Back
+639751,Neto Pessoa,Brazil,Brazil,1994-05-16 00:00:00,Attack,Centre-Forward
+641458,Carlos Miguel,Brazil,Brazil,1998-10-09 00:00:00,Goalkeeper,Goalkeeper
+642589,Fabri,Brazil,Brazil,2000-10-08 00:00:00,Attack,Centre-Forward
+642758,Aníbal Moreno,Argentina,Argentina,1999-05-13 00:00:00,Midfield,Defensive Midfield
+644157,Hugo Moura,Brazil,Brazil,1998-01-03 00:00:00,Midfield,Defensive Midfield
+644204,José Aldo,Brazil,Brazil,1998-07-25 00:00:00,Midfield,Central Midfield
+645602,Lucas Arcanjo,Brazil,Brazil,1998-08-08 00:00:00,Goalkeeper,Goalkeeper
+646404,Zanocelo,Brazil,Brazil,2001-01-30 00:00:00,Midfield,Defensive Midfield
+646432,Higor Meritão,Brazil,Brazil,1994-06-23 00:00:00,Midfield,Defensive Midfield
+646676,Matheus Aurélio,Brazil,Brazil,1999-06-23 00:00:00,Goalkeeper,Goalkeeper
+646677,Riccieli,Brazil,Brazil,1998-09-17 00:00:00,Defender,Centre-Back
+649184,Carlos Terán,Colombia,Colombia,2000-09-24 00:00:00,Defender,Centre-Back
+653348,Khellven,Brazil,Brazil,2001-02-25 00:00:00,Defender,Right-Back
+653349,Jáderson,Brazil,Brazil,2000-08-12 00:00:00,Attack,Left Winger
+654384,Vitor Pernambuco,Brazil,Brazil,1998-04-28 00:00:00,Attack,Right Winger
+654766,Santiago Moreno,Colombia,Colombia,2000-04-21 00:00:00,Attack,Right Winger
+657220,Rodrigo Villagra,Argentina,Argentina,2001-02-14 00:00:00,Midfield,Defensive Midfield
+657387,Fabiano,Brazil,Brazil,2000-03-14 00:00:00,Defender,Right-Back
+657743,Pedro Milans,Uruguay,Uruguay,2002-03-24 00:00:00,Defender,Right-Back
+657746,Cristian Olivera,Uruguay,Uruguay,2002-04-17 00:00:00,Attack,Right Winger
+658678,Christian,Brazil,Brazil,2000-12-19 00:00:00,Midfield,Central Midfield
+659264,Juan Sforza,Argentina,Argentina,2002-02-14 00:00:00,Midfield,Defensive Midfield
+661133,Cristian Medina,Argentina,Argentina,2002-06-01 00:00:00,Midfield,Central Midfield
+661245,Mateo Gamarra,Paraguay,Paraguay,2000-10-20 00:00:00,Defender,Centre-Back
+662326,Patryck,Brazil,Brazil,2003-01-18 00:00:00,Defender,Left-Back
+662327,Diego Rosa,Brazil,Brazil,2002-10-12 00:00:00,Midfield,Defensive Midfield
+662334,Marcelo Pitaluga,Brazil,Brazil,2002-12-20 00:00:00,Goalkeeper,Goalkeeper
+662453,Dylan Borrero,Colombia,Colombia,2002-01-05 00:00:00,Attack,Left Winger
+662739,Gonzalo Tapia,Chile,Chile,2002-02-18 00:00:00,Attack,Centre-Forward
+662742,Alexander Aravena,Chile,Chile,2002-09-06 00:00:00,Attack,Left Winger
+663077,Leonel Picco,Argentina,Argentina,1998-10-22 00:00:00,Midfield,Defensive Midfield
+663319,Marino Hinestroza,Colombia,Colombia,2002-07-08 00:00:00,Attack,Right Winger
+663578,Ramon,Brazil,Brazil,2001-03-13 00:00:00,Defender,Left-Back
+667411,Gustavo,Brazil,Brazil,1993-03-10 00:00:00,Goalkeeper,Goalkeeper
+668228,Matheus Martins,Brazil,Brazil,2003-07-16 00:00:00,Attack,Left Winger
+668265,Kayky,Brazil,Brazil,2003-06-11 00:00:00,Attack,Right Winger
+668268,Marquinhos,Brazil,Brazil,2003-04-07 00:00:00,Attack,Right Winger
+668953,José Herrera,Argentina,Argentina,2003-04-16 00:00:00,Attack,Right Winger
+670021,Matheus Bidu,Brazil,Brazil,1999-05-04 00:00:00,Defender,Left-Back
+670201,Lucas Piton,Brazil,Italy,2000-10-09 00:00:00,Defender,Left-Back
+670522,Matheus Davó,Brazil,Brazil,1999-08-16 00:00:00,Attack,Centre-Forward
+670965,Vitinho,Brazil,Brazil,1999-04-01 00:00:00,Attack,Left Winger
+671145,João Victor,Brazil,Brazil,1998-07-17 00:00:00,Defender,Centre-Back
+671572,Wagner Leonardo,Brazil,Brazil,1999-07-23 00:00:00,Defender,Centre-Back
+672202,Camilo,Brazil,Brazil,1999-02-23 00:00:00,Midfield,Defensive Midfield
+672292,João Lucas,Brazil,Brazil,1998-03-09 00:00:00,Defender,Right-Back
+674732,Wesley,Brazil,Brazil,1999-03-30 00:00:00,Attack,Left Winger
+675047,Daniel Peixoto,Brazil,Brazil,1997-06-30 00:00:00,Midfield,Defensive Midfield
+675178,Isidro Pitta,Paraguay,Paraguay,1999-08-14 00:00:00,Attack,Centre-Forward
+676034,Ewerthon,Brazil,Brazil,2000-11-10 00:00:00,Defender,Right-Back
+676035,Luciano Juba,Brazil,Brazil,1999-08-29 00:00:00,Defender,Left-Back
+677512,Talles Magno,Brazil,Brazil,2002-06-26 00:00:00,Attack,Left Winger
+678376,Luan Freitas,Brazil,Brazil,2001-01-20 00:00:00,Defender,Centre-Back
+678439,Mauricio,Brazil,Paraguay,2001-06-22 00:00:00,Midfield,Attacking Midfield
+678502,Guilherme Lopes,Brazil,Brazil,2002-02-14 00:00:00,Defender,Left-Back
+678853,Matheus Araújo,Brazil,Brazil,2002-05-22 00:00:00,Midfield,Attacking Midfield
+680506,José Andrés Hurtado,Ecuador,Ecuador,2001-12-23 00:00:00,Defender,Right-Back
+680681,Negueba,Brazil,Brazil,1999-12-03 00:00:00,Attack,Right Winger
+681494,Marcelinho,Brazil,Brazil,1998-07-20 00:00:00,Defender,Right-Back
+685768,Allanzinho,Brazil,Brazil,2000-04-04 00:00:00,Attack,Left Winger
+688310,Lucas Lima,Brazil,Brazil,2000-07-04 00:00:00,Midfield,Defensive Midfield
+688593,Santiago Ramos Mingo,Argentina,Argentina,2001-11-21 00:00:00,Defender,Centre-Back
+688668,Lucas Esteves,Brazil,Brazil,2000-06-24 00:00:00,Defender,Left-Back
+688684,Ronald,Brazil,Brazil,1997-06-18 00:00:00,Midfield,Defensive Midfield
+688690,Igor Formiga,Brazil,Brazil,1999-01-08 00:00:00,Defender,Right-Back
+689017,Ferreirinha,Brazil,Brazil,1997-12-31 00:00:00,Attack,Left Winger
+689211,Juan Nardoni,Argentina,Argentina,2002-07-14 00:00:00,Midfield,Central Midfield
+691811,Dudu,Brazil,Brazil,1999-06-05 00:00:00,Midfield,Defensive Midfield
+694928,Samuel Lino,Brazil,Brazil,1999-12-23 00:00:00,Attack,Left Winger
+695232,Chrystian Barletta,Brazil,Brazil,2001-07-05 00:00:00,Attack,Right Winger
+696693,Loide Augusto,Angola,Angola,2000-02-26 00:00:00,Attack,Right Winger
+696719,Gastón Benavídez,Argentina,Argentina,1995-10-23 00:00:00,Defender,Right-Back
+697845,Claudinho,Brazil,Brazil,2000-09-24 00:00:00,Defender,Right-Back
+698784,Doma,Brazil,Brazil,1998-08-29 00:00:00,Defender,Centre-Back
+700933,Derik Lacerda,Brazil,Brazil,1999-09-27 00:00:00,Attack,Centre-Forward
+703322,Bruno Gomes,Brazil,Brazil,2001-04-04 00:00:00,Defender,Right-Back
+704558,Fabinho,Brazil,Brazil,1999-11-18 00:00:00,Attack,Right Winger
+707447,Emiliano Martínez,Uruguay,Uruguay,1999-08-17 00:00:00,Midfield,Defensive Midfield
+708723,Matheus Donelli,Brazil,Brazil,2002-05-17 00:00:00,Goalkeeper,Goalkeeper
+711600,Bruno Zapelli,Argentina,Argentina,2002-05-16 00:00:00,Midfield,Attacking Midfield
+719635,Alexandro Bernabei,Argentina,Argentina,2000-09-24 00:00:00,Defender,Left-Back
+720294,Lautaro Díaz,Argentina,Argentina,1998-05-21 00:00:00,Attack,Centre-Forward
+722133,Carvalheira,Brazil,Brazil,1999-05-26 00:00:00,Midfield,Defensive Midfield
+722457,Fabrício,Brazil,Brazil,2000-06-15 00:00:00,Goalkeeper,Goalkeeper
+723853,Erick Noriega,Japan,Peru,2001-10-22 00:00:00,Midfield,Defensive Midfield
+725049,Roni,Brazil,Brazil,1999-04-15 00:00:00,Midfield,Defensive Midfield
+726092,Jajá,Brazil,Brazil,1998-11-12 00:00:00,Attack,Left Winger
+726472,Léo Pereira,Brazil,Brazil,2000-06-29 00:00:00,Attack,Left Winger
+727747,Carlos Alberto,Brazil,Brazil,2002-04-14 00:00:00,Attack,Right Winger
+727751,Caio Alexandre,Brazil,Brazil,1999-02-24 00:00:00,Midfield,Defensive Midfield
+729356,Alejandro Martínez,Argentina,Argentina,1997-04-16 00:00:00,Attack,Left Winger
+729587,Bruno Leonardo,Brazil,Brazil,1996-06-02 00:00:00,Defender,Centre-Back
+730708,Hugo,Brazil,Brazil,1997-08-29 00:00:00,Defender,Left-Back
+732443,Rafael Monti,Argentina,Argentina,1999-12-08 00:00:00,Attack,Centre-Forward
+732899,Guzmán Rodríguez,Uruguay,Uruguay,2000-02-08 00:00:00,Defender,Centre-Back
+735573,Richard Ríos,Colombia,Colombia,2000-06-02 00:00:00,Midfield,Defensive Midfield
+736652,João Paulo,Brazil,Brazil,1997-07-04 00:00:00,Defender,Centre-Back
+737821,Patrick de Paula,Brazil,Brazil,1999-09-08 00:00:00,Midfield,Defensive Midfield
+738411,Adriano,Brazil,Brazil,2003-03-07 00:00:00,Goalkeeper,Goalkeeper
+738503,Eduardo Melo,Brazil,Brazil,2001-05-13 00:00:00,Attack,Centre-Forward
+739272,Adriano Martins,Brazil,Brazil,1997-04-01 00:00:00,Defender,Centre-Back
+740085,Ênio,Brazil,Brazil,2001-03-03 00:00:00,Attack,Left Winger
+740157,Hugo,Brazil,Brazil,2001-09-20 00:00:00,Defender,Left-Back
+740272,Fintelman,Brazil,Brazil,2001-07-20 00:00:00,Goalkeeper,Goalkeeper
+740273,Nathan,Brazil,Brazil,2001-09-05 00:00:00,Defender,Right-Back
+740295,Natanael,Brazil,Brazil,2002-01-05 00:00:00,Defender,Right-Back
+740378,Wermeson,,Brazil,2001-02-16 00:00:00,Midfield,Attacking Midfield
+740491,Kelvi Gomes,Brazil,Brazil,2002-10-17 00:00:00,Midfield,Defensive Midfield
+740501,Gabriel Xavier,Brazil,Brazil,2001-05-06 00:00:00,Defender,Centre-Back
+741021,Matheus Bahia,Brazil,Brazil,1999-08-11 00:00:00,Defender,Left-Back
+742034,Léo Linck,Brazil,Brazil,2001-03-03 00:00:00,Goalkeeper,Goalkeeper
+742073,Wallisson,Brazil,Brazil,1997-09-23 00:00:00,Midfield,Defensive Midfield
+742855,Gabriel Lacerda,Brazil,Brazil,1999-08-29 00:00:00,Defender,Centre-Back
+743586,Mycael,Brazil,Brazil,2004-03-12 00:00:00,Goalkeeper,Goalkeeper
+743588,Rômulo,Brazil,Brazil,2004-01-31 00:00:00,Defender,Centre-Back
+743593,Rodriguinho,Brazil,Brazil,2004-03-16 00:00:00,Midfield,Attacking Midfield
+743597,Matheus França,Brazil,Brazil,2004-04-01 00:00:00,Midfield,Attacking Midfield
+743951,Thiago Borbas,Uruguay,Uruguay,2002-04-07 00:00:00,Attack,Centre-Forward
+744024,João Marcelo,Brazil,Brazil,2000-06-13 00:00:00,Defender,Centre-Back
+745191,Ramón Sosa,Paraguay,Paraguay,1999-08-31 00:00:00,Attack,Second Striker
+745927,Kevin Serna,Colombia,Colombia,1997-12-17 00:00:00,Attack,Right Winger
+747148,Emerson Batalla,Colombia,Colombia,2001-06-30 00:00:00,Attack,Right Winger
+748601,Gastón Ávila,Argentina,Argentina,2001-09-30 00:00:00,Defender,Centre-Back
+749559,Victor Hugo,Brazil,Brazil,2004-05-11 00:00:00,Midfield,Central Midfield
+752560,Gustavo Maia,Brazil,Brazil,2001-01-22 00:00:00,Attack,Left Winger
+766258,Kaio César,Brazil,Brazil,2004-02-15 00:00:00,Attack,Right Winger
+787269,Fabrício Daniel,Brazil,Brazil,1997-07-23 00:00:00,Attack,Right Winger
+788361,Moisés,Brazil,Brazil,1996-09-02 00:00:00,Attack,Left Winger
+788861,Matheus Babi,Brazil,Brazil,1997-07-18 00:00:00,Attack,Centre-Forward
+789856,Caio Roque,Brazil,Brazil,2002-01-09 00:00:00,Defender,Left-Back
+793815,Rezende,Brazil,Brazil,1995-01-02 00:00:00,Midfield,Defensive Midfield
+794925,Edson Carioca,Brazil,Brazil,1997-06-04 00:00:00,Attack,Centre-Forward
+798114,Calebe,Brazil,Brazil,2000-04-30 00:00:00,Midfield,Attacking Midfield
+798167,Felipinho,Brazil,Brazil,1997-01-13 00:00:00,Defender,Left-Back
+800732,Diego Hernández,Uruguay,Uruguay,2000-06-22 00:00:00,Attack,Left Winger
+802646,Pierre,Brazil,Brazil,2002-03-12 00:00:00,Midfield,Central Midfield
+802809,Maurício Garcez,Brazil,Brazil,1997-03-16 00:00:00,Attack,Left Winger
+808507,Denilson,Brazil,Brazil,2001-03-23 00:00:00,Midfield,Central Midfield
+808509,Danilo,Brazil,Brazil,2001-04-29 00:00:00,Midfield,Central Midfield
+809716,Lucas Freitas,Brazil,Brazil,2001-01-20 00:00:00,Defender,Centre-Back
+811219,Newton,Brazil,Brazil,2000-03-12 00:00:00,Midfield,Defensive Midfield
+813044,Elias Manoel,Brazil,Brazil,2001-11-30 00:00:00,Attack,Centre-Forward
+813108,Vinicius Balieiro,Brazil,Brazil,1999-05-28 00:00:00,Midfield,Defensive Midfield
+815558,Martinelli,Brazil,Brazil,2001-10-05 00:00:00,Midfield,Defensive Midfield
+816129,Vanderlan,Brazil,Brazil,2002-09-07 00:00:00,Defender,Left-Back
+816144,Lucas Barbosa,Brazil,Brazil,2001-02-22 00:00:00,Attack,Right Winger
+818068,Magrão,Brazil,Brazil,2000-05-15 00:00:00,Goalkeeper,Goalkeeper
+825780,Zé Vitor,Brazil,Brazil,2000-05-02 00:00:00,Midfield,Central Midfield
+828045,Miguel Monsalve,Colombia,Colombia,2004-02-27 00:00:00,Midfield,Attacking Midfield
+829378,Braian Aguirre,Argentina,Argentina,2000-07-28 00:00:00,Defender,Right-Back
+829969,Lucas Esquivel,Argentina,Argentina,2001-10-14 00:00:00,Defender,Left-Back
+833886,Franco Catarozzi,Uruguay,Uruguay,2000-04-02 00:00:00,Midfield,Central Midfield
+834443,Tiago Cóser,Brazil,Brazil,2004-01-16 00:00:00,Defender,Centre-Back
+834444,Victor Gabriel,Brazil,Brazil,2004-04-28 00:00:00,Defender,Centre-Back
+834445,Serafim,Brazil,Brazil,2004-05-16 00:00:00,Defender,Centre-Back
+834467,Kauê,Brazil,Brazil,2004-10-22 00:00:00,Midfield,Central Midfield
+837534,Luiz Filipe,Brazil,Brazil,2001-05-28 00:00:00,Attack,Right Winger
+838386,Leandro Mathias,Brazil,Brazil,2004-11-14 00:00:00,Goalkeeper,Goalkeeper
+838387,Léo Mana,Brazil,Brazil,2004-04-06 00:00:00,Defender,Right-Back
+839031,Leonel Pérez,Argentina,Argentina,2004-08-09 00:00:00,Midfield,Defensive Midfield
+840431,Gustavo,Brazil,Brazil,2002-09-11 00:00:00,Midfield,Attacking Midfield
+841263,Pedro Rangel,Brazil,Brazil,2000-06-29 00:00:00,Goalkeeper,Goalkeeper
+842370,João Victor,Brazil,Brazil,2004-04-27 00:00:00,Attack,Left Winger
+843397,Rubens,Brazil,Brazil,2001-06-21 00:00:00,Defender,Left-Back
+844797,Flaco López,Argentina,Argentina,2000-12-06 00:00:00,Attack,Centre-Forward
+849582,Agustín Giay,Argentina,Argentina,2004-01-16 00:00:00,Defender,Right-Back
+851595,Jefté,Brazil,Brazil,2003-12-21 00:00:00,Defender,Left-Back
+853529,Paulo Baya,Brazil,Brazil,1999-07-26 00:00:00,Attack,Left Winger
+856047,Mateo Ponte,Uruguay,Uruguay,2003-05-24 00:00:00,Defender,Right-Back
+856085,John Kennedy,Brazil,Brazil,2002-05-18 00:00:00,Attack,Centre-Forward
+856143,Luciano Rodríguez,Uruguay,Uruguay,2003-07-16 00:00:00,Attack,Centre-Forward
+856990,Everton,Brazil,Brazil,1995-04-10 00:00:00,Defender,Right-Back
+861852,Damián Bobadilla,Paraguay,Paraguay,2001-07-11 00:00:00,Midfield,Central Midfield
+862574,Mateus Carvalho,Brazil,Brazil,2002-03-18 00:00:00,Midfield,Defensive Midfield
+863073,Lucas Gazal,Brazil,Brazil,1999-08-06 00:00:00,Defender,Centre-Back
+863104,Da Silva,Brazil,Brazil,2001-02-07 00:00:00,Defender,Centre-Back
+865028,Lenny Lobato,Brazil,Brazil,2001-02-03 00:00:00,Attack,Left Winger
+866842,Renzo,Brazil,Brazil,2001-10-17 00:00:00,Defender,Centre-Back
+867461,Rômulo,Brazil,Brazil,2001-10-07 00:00:00,Midfield,Attacking Midfield
+867847,Micael,Brazil,Brazil,2000-08-12 00:00:00,Defender,Centre-Back
+868891,Adson,Brazil,Brazil,2000-10-06 00:00:00,Attack,Right Winger
+869437,Anthoni,Brazil,Brazil,2002-01-23 00:00:00,Goalkeeper,Goalkeeper
+869477,Rodrigo Santos,Brazil,Brazil,2000-09-18 00:00:00,Midfield,Defensive Midfield
+870778,Mateus Silva,Brazil,Brazil,1998-10-07 00:00:00,Defender,Right-Back
+874223,Gustavo Martins,Brazil,Brazil,2002-08-11 00:00:00,Defender,Centre-Back
+874307,Thalisson,Brazil,Brazil,2002-01-20 00:00:00,Defender,Centre-Back
+874844,Lucas Villalba,Uruguay,Uruguay,2001-05-11 00:00:00,Attack,Right Winger
+875328,Biel,Brazil,Brazil,2001-04-01 00:00:00,Attack,Left Winger
+876739,Matheus Cunha,Brazil,Brazil,2001-05-24 00:00:00,Goalkeeper,Goalkeeper
+876874,Vini Paulista,Brazil,Brazil,2001-03-22 00:00:00,Midfield,Defensive Midfield
+877787,Ryan Guilherme,Brazil,Brazil,2002-12-07 00:00:00,Midfield,Central Midfield
+878037,Gabriel Grando,Brazil,Brazil,2000-03-29 00:00:00,Goalkeeper,Goalkeeper
+879217,Kaiki,Brazil,Brazil,2003-03-08 00:00:00,Defender,Left-Back
+880217,Alix,Brazil,Brazil,1999-11-06 00:00:00,Defender,Centre-Back
+881645,Ignacio Sosa,Uruguay,Uruguay,2003-08-31 00:00:00,Midfield,Central Midfield
+883623,Renan Peixoto,Brazil,Brazil,2000-02-21 00:00:00,Attack,Centre-Forward
+884072,Jeffinho,Brazil,Brazil,1999-12-30 00:00:00,Attack,Left Winger
+887801,Nathan Mendes,Brazil,Brazil,2002-08-19 00:00:00,Defender,Right-Back
+888545,Eros Mancuso,Argentina,Argentina,1999-04-17 00:00:00,Defender,Right-Back
+891353,Cuiabano,Brazil,Brazil,2003-02-16 00:00:00,Defender,Left-Back
+891672,Gustavo Caballero,Paraguay,Paraguay,2001-09-21 00:00:00,Attack,Left Winger
+892089,Pablo Maia,Brazil,Brazil,2002-01-10 00:00:00,Midfield,Defensive Midfield
+892091,Mandaca,Brazil,Brazil,2001-10-02 00:00:00,Midfield,Central Midfield
+894532,Young,Brazil,Brazil,2002-03-07 00:00:00,Goalkeeper,Goalkeeper
+895926,Joaquín Lavega,Uruguay,Uruguay,2005-02-03 00:00:00,Attack,Left Winger
+896338,Kervin Andrade,Venezuela,Venezuela,2005-04-13 00:00:00,Midfield,Attacking Midfield
+897051,Alan Minda,Ecuador,Ecuador,2003-05-14 00:00:00,Attack,Right Winger
+898350,Facundo Bernal,Uruguay,Uruguay,2003-08-21 00:00:00,Midfield,Defensive Midfield
+899026,Lacerda,Brazil,Brazil,2005-02-13 00:00:00,Goalkeeper,Goalkeeper
+906774,Du Queiroz,Brazil,Brazil,2000-01-07 00:00:00,Midfield,Central Midfield
+907359,Diógenes,Brazil,Brazil,2001-01-06 00:00:00,Goalkeeper,Goalkeeper
+921863,Douglas Mendes,Brazil,Brazil,2004-06-13 00:00:00,Defender,Centre-Back
+929866,João Moreira,Brazil,Brazil,2004-05-21 00:00:00,Defender,Right-Back
+931007,Evertton Araújo,Brazil,Brazil,2003-02-28 00:00:00,Midfield,Defensive Midfield
+935978,João Vitor,Brazil,Brazil,1998-03-31 00:00:00,Midfield,Central Midfield
+936544,Erick Pulga,Brazil,Brazil,2000-10-02 00:00:00,Attack,Left Winger
+943237,Cleiton,Brazil,Brazil,2003-04-25 00:00:00,Defender,Centre-Back
+943837,Vitor Roque,Brazil,Brazil,2005-02-28 00:00:00,Attack,Centre-Forward
+950393,Viery,Brazil,Brazil,2005-01-02 00:00:00,Defender,Centre-Back
+957461,Andrés Gómez,Colombia,Colombia,2002-09-12 00:00:00,Attack,Left Winger
+958598,Robert Renan,Brazil,Brazil,2003-10-11 00:00:00,Defender,Centre-Back
+959088,Thiago Beltrame,Brazil,Brazil,2003-07-02 00:00:00,Goalkeeper,Goalkeeper
+959092,Ronald,Brazil,Brazil,2003-02-11 00:00:00,Midfield,Defensive Midfield
+961046,Matheus Gonçalves,Brazil,Brazil,2005-08-18 00:00:00,Attack,Right Winger
+964580,Wesley,Brazil,Brazil,2003-09-06 00:00:00,Defender,Right-Back
+964582,Jhon Jhon,Brazil,Brazil,2002-09-09 00:00:00,Midfield,Attacking Midfield
+964591,Naves,Brazil,Brazil,2002-05-08 00:00:00,Defender,Centre-Back
+972864,Lelê,Brazil,Brazil,1997-10-01 00:00:00,Attack,Centre-Forward
+973569,Rwan Cruz,Brazil,Brazil,2001-05-20 00:00:00,Attack,Centre-Forward
+974488,Pedro Morisco,Brazil,Brazil,2004-01-10 00:00:00,Goalkeeper,Goalkeeper
+974652,Johan Rojas,Colombia,Colombia,2002-09-20 00:00:00,Midfield,Attacking Midfield
+975191,Henry Mosquera,Colombia,Colombia,2001-11-15 00:00:00,Attack,Left Winger
+976103,Edison Negueba,Brazil,Brazil,2000-10-24 00:00:00,Attack,Left Winger
+976522,Giovanni Pavani,Brazil,Brazil,1996-11-22 00:00:00,Midfield,Central Midfield
+976561,Janderson,Brazil,Brazil,1999-05-06 00:00:00,Attack,Centre-Forward
+976951,Jardiel,Brazil,Brazil,2005-03-21 00:00:00,Attack,Centre-Forward
+977463,Rodriguinho,Brazil,Brazil,2003-06-05 00:00:00,Attack,Left Winger
+977465,Gustavo Marques,Brazil,Brazil,2001-10-09 00:00:00,Defender,Centre-Back
+978004,Natã,Brazil,Brazil,2001-06-05 00:00:00,Defender,Centre-Back
+978039,Marcos Paulo,Brazil,Brazil,2003-01-18 00:00:00,Defender,Centre-Back
+978057,Petterson,Brazil,Brazil,2004-01-04 00:00:00,Attack,Centre-Forward
+978121,Gabriel Delfim,Brazil,Brazil,2002-07-10 00:00:00,Goalkeeper,Goalkeeper
+979931,Gabriel Souza,Brazil,Brazil,2002-12-25 00:00:00,Defender,Right-Back
+980463,Marcos Victor,Brazil,Brazil,2001-12-26 00:00:00,Defender,Centre-Back
+980837,Felipe Negrucci,Brazil,Brazil,2004-05-14 00:00:00,Midfield,Defensive Midfield
+980854,Ythallo,Brazil,Brazil,2004-07-22 00:00:00,Defender,Centre-Back
+982549,Lucca,Brazil,Brazil,2003-04-02 00:00:00,Attack,Centre-Forward
+982617,Hércules,Brazil,Brazil,2000-10-20 00:00:00,Midfield,Central Midfield
+984096,Jair Cunha,Brazil,Brazil,2005-03-07 00:00:00,Defender,Centre-Back
+984416,Rodrigo Castillo,Argentina,Argentina,1999-02-26 00:00:00,Attack,Centre-Forward
+984480,Mateo Sanabria,Argentina,Argentina,2004-03-31 00:00:00,Attack,Left Winger
+985172,David Ricardo,Brazil,Brazil,2002-12-21 00:00:00,Defender,Centre-Back
+985351,Renato Marques,Brazil,Brazil,2003-12-09 00:00:00,Attack,Centre-Forward
+989455,Alan Saldivia,Uruguay,Uruguay,2002-04-06 00:00:00,Defender,Centre-Back
+989925,Brahian Palacios,Colombia,Colombia,2002-11-24 00:00:00,Attack,Right Winger
+993566,Hudson,Brazil,Brazil,2001-01-14 00:00:00,Midfield,Defensive Midfield
+994029,Bernardo,Brazil,Brazil,2005-03-11 00:00:00,Defender,Centre-Back
+994622,Cipriano,Brazil,Brazil,2002-11-09 00:00:00,Defender,Centre-Back
+995638,Nicolás Ferreira,Uruguay,Uruguay,2002-02-07 00:00:00,Attack,Left Winger
+995883,Gabriel,Brazil,Brazil,2003-10-18 00:00:00,Defender,Centre-Back
+997465,Rubens,Brazil,Brazil,2003-03-28 00:00:00,Attack,Right Winger
+997714,Alexsander,Brazil,Brazil,2003-10-08 00:00:00,Midfield,Defensive Midfield
+997947,Otávio Costa,Brazil,Brazil,2005-12-27 00:00:00,Goalkeeper,Goalkeeper
+998742,Shola Ogundana,Nigeria,Nigeria,2005-02-22 00:00:00,Attack,Left Winger
+1004065,Cristian Renato,Brazil,Brazil,2000-02-18 00:00:00,Attack,Centre-Forward
+1004728,Dudu,Brazil,Brazil,2006-01-01 00:00:00,Midfield,Attacking Midfield
+1004738,João Cruz,Brazil,Brazil,2006-05-12 00:00:00,Midfield,Central Midfield
+1004739,Bahia,Brazil,Brazil,2006-01-02 00:00:00,Midfield,Central Midfield
+1005582,Phillipe Gabriel,Brazil,Brazil,2006-02-23 00:00:00,Goalkeeper,Goalkeeper
+1005583,Alysson,Brazil,Brazil,2006-05-05 00:00:00,Attack,Right Winger
+1005585,Pepê Fermino,,Brazil,2007-02-12 00:00:00,Midfield,Attacking Midfield
+1005640,Arthur Sousa,Brazil,Brazil,2003-03-12 00:00:00,Attack,Centre-Forward
+1005642,Ryan,Brazil,Brazil,2003-07-15 00:00:00,Midfield,Defensive Midfield
+1005650,Tchoca,Brazil,Brazil,2003-12-31 00:00:00,Defender,Centre-Back
+1005653,Kauê,Brazil,Brazil,2004-02-08 00:00:00,Goalkeeper,Goalkeeper
+1005656,Felipe Longo,Brazil,Brazil,2005-03-05 00:00:00,Goalkeeper,Goalkeeper
+1009030,Lorran,Brazil,Brazil,2006-07-04 00:00:00,Midfield,Attacking Midfield
+1009031,Henrique Carmo,Brazil,Brazil,2006-11-09 00:00:00,Attack,Right Winger
+1012174,Iago Teodoro,Brazil,Brazil,2005-04-18 00:00:00,Defender,Centre-Back
+1012564,Rayan,Brazil,Brazil,2006-08-03 00:00:00,Attack,Right Winger
+1013922,Rodrigo Atencio,Argentina,Argentina,2002-06-30 00:00:00,Attack,Right Winger
+1022342,Léo Aragão,Brazil,Brazil,2002-04-19 00:00:00,Goalkeeper,Goalkeeper
+1022594,Léo Jacó,,Brazil,2005-04-06 00:00:00,Attack,Centre-Forward
+1024605,André Henrique,Brazil,Brazil,2001-12-17 00:00:00,Attack,Centre-Forward
+1027026,Maik,Brazil,Brazil,2005-01-03 00:00:00,Defender,Right-Back
+1027788,Enzo Vagner,,Brazil,2006-07-28 00:00:00,Attack,Centre-Forward
+1029227,Breno Bidon,Brazil,Brazil,2005-02-20 00:00:00,Midfield,Central Midfield
+1031409,Zé Henrique,Brazil,Brazil,2004-10-23 00:00:00,Goalkeeper,Goalkeeper
+1032891,Kevyson,Brazil,Brazil,2004-03-29 00:00:00,Defender,Left-Back
+1039533,Rubén Lezcano,Paraguay,Paraguay,2004-02-09 00:00:00,Midfield,Attacking Midfield
+1044131,Roger Gabriel,Brazil,Brazil,2007-02-12 00:00:00,Midfield,Attacking Midfield
+1044132,Ricardo Mathias,Brazil,Brazil,2006-07-25 00:00:00,Attack,Centre-Forward
+1047465,Emerson Galego,Brazil,Brazil,1999-08-10 00:00:00,Attack,Right Winger
+1051322,Robert Santos,Brazil,Brazil,2003-07-20 00:00:00,Midfield,Attacking Midfield
+1052819,Léo Derik,Brazil,Brazil,2005-07-24 00:00:00,Defender,Left-Back
+1056993,Estêvão,Brazil,Brazil,2007-04-24 00:00:00,Attack,Right Winger
+1063811,Miguelito,Bolivia,Bolivia,2004-04-25 00:00:00,Midfield,Attacking Midfield
+1065802,Wesley Santos,,Brazil,2004-06-06 00:00:00,Defender,Right-Back
+1072157,Thalys,Brazil,Brazil,2005-02-22 00:00:00,Attack,Centre-Forward
+1074501,Cristhian Loor,Ecuador,Ecuador,2006-03-09 00:00:00,Goalkeeper,Goalkeeper
+1074584,Keny Arroyo,Ecuador,Ecuador,2006-02-14 00:00:00,Attack,Right Winger
+1082521,Athyrson,Brazil,Brazil,2004-01-06 00:00:00,Attack,Left Winger
+1082523,Lucca Prior,Brazil,Brazil,2004-02-12 00:00:00,Midfield,Attacking Midfield
+1082543,Dyogo Alves,Brazil,Brazil,2004-01-09 00:00:00,Goalkeeper,Goalkeeper
+1082582,Gustavo Mancha,Brazil,Brazil,2004-07-25 00:00:00,Defender,Centre-Back
+1082593,Vinicinho,Brazil,Brazil,2004-02-20 00:00:00,Attack,Left Winger
+1082602,Wallace Yan,Brazil,Brazil,2005-02-08 00:00:00,Attack,Centre-Forward
+1082609,Daniel Sales,Brazil,Brazil,2006-06-23 00:00:00,Defender,Right-Back
+1082625,Patrick,Brazil,Brazil,2004-03-19 00:00:00,Midfield,Defensive Midfield
+1082631,Allan,Brazil,Brazil,2004-04-19 00:00:00,Attack,Right Winger
+1082637,Jota,Brazil,Brazil,2004-02-06 00:00:00,Midfield,Central Midfield
+1082700,Kayke,Brazil,Brazil,2004-04-28 00:00:00,Attack,Left Winger
+1082707,Kauan Faria,Brazil,Brazil,2003-04-07 00:00:00,Defender,Centre-Back
+1082820,Italo Vargas,Brazil,Brazil,2002-10-13 00:00:00,Attack,Left Winger
+1082840,Kauã Davi,,Brazil,2004-01-17 00:00:00,Defender,Right-Back
+1082850,Deivid Washington,Brazil,Brazil,2005-06-05 00:00:00,Attack,Centre-Forward
+1082852,Hyan,Brazil,Brazil,2004-03-24 00:00:00,Midfield,Central Midfield
+1083069,Isaac,Brazil,Brazil,2004-03-26 00:00:00,Attack,Centre-Forward
+1083073,Cadu,Brazil,Brazil,2004-05-24 00:00:00,Attack,Centre-Forward
+1083095,Tiago,Brazil,Brazil,2005-04-08 00:00:00,Attack,Left Winger
+1083099,Lawan,Brazil,Brazil,2005-05-25 00:00:00,Attack,Centre-Forward
+1083109,Vitinho,Brazil,Brazil,2004-04-28 00:00:00,Attack,Right Winger
+1083207,Jonathan Jesus,Brazil,Brazil,2004-05-27 00:00:00,Defender,Centre-Back
+1083218,Gabriel Silva,,Brazil,2004-04-18 00:00:00,Midfield,Attacking Midfield
+1083245,Murilo Rhikman,Brazil,Brazil,2006-03-13 00:00:00,Midfield,Defensive Midfield
+1083247,Bruno Alves,Brazil,Brazil,2005-08-04 00:00:00,Defender,Centre-Back
+1083600,Nathan Fernandes,Brazil,Brazil,2005-02-16 00:00:00,Attack,Right Winger
+1083635,Davi Schuindt,Brazil,Brazil,2004-04-26 00:00:00,Defender,Centre-Back
+1083885,Leandrinho,Brazil,Brazil,2005-03-17 00:00:00,Defender,Left-Back
+1083886,Allan Vitor,Brazil,Brazil,2004-08-01 00:00:00,Goalkeeper,Goalkeeper
+1083887,Pablo,Brazil,Brazil,2003-02-11 00:00:00,Goalkeeper,Goalkeeper
+1083888,Paulinho,Brazil,Brazil,2005-05-23 00:00:00,Defender,Right-Back
+1083962,GB,Brazil,Brazil,2005-01-05 00:00:00,Attack,Centre-Forward
+1083966,Cauan Barros,Brazil,Brazil,2004-05-06 00:00:00,Midfield,Defensive Midfield
+1083969,Guilherme Estrella,Brazil,Brazil,2005-01-06 00:00:00,Midfield,Attacking Midfield
+1083970,JP,Brazil,Brazil,2005-04-19 00:00:00,Midfield,Central Midfield
+1084069,Gustavo Reis,Brazil,Brazil,2005-06-10 00:00:00,Goalkeeper,Goalkeeper
+1084070,Chumbinho,Brazil,Brazil,2003-09-22 00:00:00,Midfield,Defensive Midfield
+1084073,Marcelinho Braz,Brazil,Brazil,2004-08-16 00:00:00,Midfield,Attacking Midfield
+1084076,Fernando Costa,Brazil,Brazil,2004-02-01 00:00:00,Goalkeeper,Goalkeeper
+1084081,Gustavo Neves,Brazil,Brazil,2004-04-23 00:00:00,Midfield,Central Midfield
+1084626,Felipe Cardoso,Brazil,Brazil,2003-03-04 00:00:00,Attack,Left Winger
+1084629,David Antunes,Brazil,Brazil,2005-08-17 00:00:00,Midfield,Central Midfield
+1084667,Isaac,Brazil,Brazil,2004-04-24 00:00:00,Attack,Left Winger
+1084816,Zé Guilherme,Brazil,Brazil,2005-03-16 00:00:00,Defender,Left-Back
+1086258,Souza,Brazil,Brazil,2006-06-16 00:00:00,Defender,Left-Back
+1086632,Abner,Brazil,Brazil,2004-04-19 00:00:00,Defender,Centre-Back
+1087334,Jordan Barrera,Colombia,Colombia,2006-04-11 00:00:00,Midfield,Attacking Midfield
+1088802,Caipira,Brazil,Brazil,2005-02-15 00:00:00,Defender,Right-Back
+1089144,Gabriel Carvalho,Brazil,Brazil,2007-08-17 00:00:00,Attack,Right Winger
+1089609,Kayky Almeida,Brazil,Brazil,2005-05-01 00:00:00,Defender,Centre-Back
+1089955,JP Chermont,Brazil,Brazil,2006-01-18 00:00:00,Defender,Right-Back
+1089956,Rodrigo Falcão,Brazil,Brazil,2005-03-23 00:00:00,Goalkeeper,Goalkeeper
+1089958,Gabriel Bontempo,Brazil,Brazil,2005-01-16 00:00:00,Midfield,Central Midfield
+1090819,Lucas Ronier,Brazil,Brazil,2004-11-26 00:00:00,Attack,Right Winger
+1091022,David Braga,Brazil,Brazil,2001-12-11 00:00:00,Midfield,Defensive Midfield
+1091605,Marcelo,Brazil,Brazil,2006-02-12 00:00:00,Goalkeeper,Goalkeeper
+1091607,Rhuan Gabriel,Brazil,Brazil,2006-02-06 00:00:00,Midfield,Attacking Midfield
+1091608,Fernando,Brazil,Brazil,2005-04-12 00:00:00,Attack,Right Winger
+1091893,Zé Breno,Brazil,Brazil,2004-06-06 00:00:00,Midfield,Defensive Midfield
+1092429,João Almeida,Brazil,Brazil,2006-01-16 00:00:00,Defender,Left-Back
+1092623,Anthony,Brazil,Brazil,2005-07-12 00:00:00,Defender,Centre-Back
+1093267,Yan,Brazil,Brazil,2005-11-04 00:00:00,Defender,Right-Back
+1093863,Aranha,Brazil,Brazil,2005-02-07 00:00:00,Goalkeeper,Goalkeeper
+1093864,Gilberto Junior,Brazil,Brazil,2005-03-27 00:00:00,Defender,Right-Back
+1093865,David Kauã,Brazil,Brazil,2005-03-12 00:00:00,Midfield,Central Midfield
+1093922,Luisão,Brazil,Brazil,2003-09-09 00:00:00,Defender,Centre-Back
+1093951,Renê,Brazil,Brazil,2003-10-07 00:00:00,Attack,Left Winger
+1094387,Chiqueti,Brazil,Brazil,2005-09-02 00:00:00,Midfield,Attacking Midfield
+1094501,Hugo Leonardo,,Brazil,2004-01-19 00:00:00,Midfield,Defensive Midfield
+1094530,Kauan,Brazil,Brazil,2003-04-27 00:00:00,Goalkeeper,Goalkeeper
+1094961,Paulo Roberto,,Brazil,2005-11-13 00:00:00,Defender,Right-Back
+1095547,Benassi,Brazil,Brazil,2003-12-17 00:00:00,Goalkeeper,Goalkeeper
+1095552,Gustavo Prado,Brazil,Brazil,2005-06-06 00:00:00,Attack,Right Winger
+1095624,Kadu Santos,Brazil,Brazil,2005-08-16 00:00:00,Defender,Right-Back
+1095630,Tico,Brazil,Brazil,2006-09-21 00:00:00,Attack,Right Winger
+1096223,Pedro Ataíde,Brazil,Brazil,2005-06-28 00:00:00,Attack,Centre-Forward
+1096275,Davi Góes,Brazil,Brazil,2005-06-22 00:00:00,Midfield,Defensive Midfield
+1096506,Isac,Brazil,Brazil,2006-04-02 00:00:00,Defender,Centre-Back
+1096605,Kauan Toledo,Brazil,Brazil,2006-04-15 00:00:00,Attack,Right Winger
+1097174,Everton Maceió,Brazil,Brazil,2003-07-14 00:00:00,Attack,Right Winger
+1097187,Bruninho,Brazil,Brazil,2005-06-11 00:00:00,Midfield,Central Midfield
+1097224,Janderson,Brazil,Brazil,2005-08-31 00:00:00,Defender,Centre-Back
+1098726,Zé Phelipe,Brazil,Brazil,2005-06-14 00:00:00,Midfield,Defensive Midfield
+1100071,Pablo,Brazil,Brazil,2003-08-03 00:00:00,Midfield,Attacking Midfield
+1101124,Gustavinho,Brazil,Brazil,2005-04-07 00:00:00,Midfield,Defensive Midfield
+1101447,Iván Román,Chile,Chile,2006-07-12 00:00:00,Defender,Centre-Back
+1109027,Victor,Brazil,Brazil,2006-05-03 00:00:00,Goalkeeper,Goalkeeper
+1109029,Sidney Duarte,Brazil,Brazil,2006-03-12 00:00:00,Midfield,Defensive Midfield
+1110658,Leozinho,Brazil,Brazil,1998-12-05 00:00:00,Attack,Right Winger
+1112486,Jhoan Hernández,Colombia,Colombia,2006-02-20 00:00:00,Defender,Left-Back
+1114595,João Andrade,,Brazil,2006-06-15 00:00:00,Attack,Centre-Forward
+1115489,Felipinho,Brazil,Brazil,2001-10-18 00:00:00,Midfield,Central Midfield
+1115722,Arthur Gabriel,Brazil,Brazil,2005-09-04 00:00:00,Defender,Left-Back
+1116387,Guilherme Luiz,Brazil,Brazil,2005-04-25 00:00:00,Attack,Centre-Forward
+1116537,Kevyn Monteiro,,Brazil,2005-09-13 00:00:00,Defender,Centre-Back
+1116605,Larson,Brazil,Brazil,2005-07-10 00:00:00,Midfield,Central Midfield
+1116612,Diego Esser,Brazil,Brazil,2005-04-13 00:00:00,Goalkeeper,Goalkeeper
+1116620,Rhyan,,Brazil,2006-01-03 00:00:00,Goalkeeper,Goalkeeper
+1116636,João Loiola,Brazil,Brazil,2005-04-14 00:00:00,Defender,Centre-Back
+1117807,João Alencar,Brazil,Brazil,2007-06-25 00:00:00,Defender,Centre-Back
+1119008,Julio Fidelis,Brazil,Brazil,2006-11-06 00:00:00,Defender,Right-Back
+1122597,Matheus Soares,Brazil,Brazil,2005-01-10 00:00:00,Goalkeeper,Goalkeeper
+1124296,Matheus Reis,Mexico,Mexico,2007-04-02 00:00:00,Attack,Left Winger
+1124298,Riquelme Fillipi,Brazil,Brazil,2006-09-15 00:00:00,Attack,Left Winger
+1124553,Robert,Brazil,Brazil,2005-02-03 00:00:00,Goalkeeper,Goalkeeper
+1127043,Gabriel Justino,Brazil,Brazil,2006-04-16 00:00:00,Defender,Centre-Back
+1127813,Matheus Alves,Brazil,Brazil,2005-03-05 00:00:00,Midfield,Attacking Midfield
+1128780,Gabriel Bahia,Brazil,Brazil,1998-11-24 00:00:00,Defender,Centre-Back
+1130056,Luiz Henrique,Brazil,Brazil,2005-02-08 00:00:00,Midfield,Central Midfield
+1130185,Yuri Leles,Brazil,Brazil,2007-04-17 00:00:00,Attack,Centre-Forward
+1139255,Enzo,Brazil,Brazil,2002-07-18 00:00:00,Defender,Left-Back
+1141141,Vinicius Eduardo,Brazil,Brazil,2005-02-18 00:00:00,Defender,Centre-Back
+1141364,Jemmes,Brazil,Brazil,2000-04-09 00:00:00,Defender,Centre-Back
+1152154,Tomás Pérez,Argentina,Argentina,2005-08-26 00:00:00,Midfield,Defensive Midfield
+1152256,Leonan Santos,,Brazil,2000-08-05 00:00:00,Defender,Centre-Back
+1156563,Igor Serrote,Brazil,Brazil,2005-03-01 00:00:00,Defender,Right-Back
+1158001,Luighi,Brazil,Brazil,2006-04-30 00:00:00,Attack,Centre-Forward
+1159259,Euder,Brazil,Brazil,2005-03-18 00:00:00,Midfield,Defensive Midfield
+1174214,Sergio Palacios,Colombia,Colombia,2005-02-14 00:00:00,Defender,Centre-Back
+1180021,Erick Belé,Brazil,Brazil,2007-01-21 00:00:00,Midfield,Attacking Midfield
+1182665,Néiser Villarreal,Colombia,Colombia,2005-04-24 00:00:00,Attack,Centre-Forward
+1193865,Pedro Cobra,Brazil,Brazil,2006-05-15 00:00:00,Goalkeeper,Goalkeeper
+1193868,João Souza,Brazil,Brazil,2007-01-01 00:00:00,Defender,Centre-Back
+1202381,Felipe Preis,Brazil,Brazil,2005-11-19 00:00:00,Goalkeeper,Goalkeeper
+1202387,Ryan Francisco,Brazil,Brazil,2006-11-21 00:00:00,Attack,Centre-Forward
+1206621,Jorge Meurer,Brazil,Brazil,2001-04-03 00:00:00,Goalkeeper,Goalkeeper
+1215842,Wendell Sacramento,Brazil,Brazil,2005-08-31 00:00:00,Attack,Left Winger
+1218994,Stanley Boateng,Ghana,Ghana,2005-03-22 00:00:00,Defender,Centre-Back
+1219248,Kayke Queiroz,Brazil,Brazil,2006-06-19 00:00:00,Attack,Centre-Forward
+1219749,Riquelme,Brazil,Brazil,2007-03-13 00:00:00,Attack,Right Winger
+1219751,Léo Jance,Brazil,Brazil,2005-03-23 00:00:00,Defender,Left-Back
+1219752,Isaque,Brazil,Brazil,2007-02-24 00:00:00,Midfield,Attacking Midfield
+1219848,Igor Felisberto,Brazil,Brazil,2007-03-07 00:00:00,Defender,Right-Back
+1219849,Lucas Ferreira,Brazil,Brazil,2006-04-28 00:00:00,Attack,Right Winger
+1219851,Paulinho,Brazil,Brazil,2005-05-17 00:00:00,Attack,Centre-Forward
+1220008,Allex,Brazil,Brazil,2006-05-04 00:00:00,Midfield,Attacking Midfield
+1220010,Yago Noal,Brazil,Brazil,2007-02-05 00:00:00,Midfield,Attacking Midfield
+1220141,Mateus Xavier,Brazil,Brazil,2007-06-29 00:00:00,Attack,Left Winger
+1220143,Luca Meirelles,Brazil,Brazil,2007-03-15 00:00:00,Attack,Centre-Forward
+1220180,Mateus Iseppe,Brazil,Brazil,2006-05-02 00:00:00,Midfield,Attacking Midfield
+1220181,Maykon Jesus,Brazil,Brazil,2005-12-07 00:00:00,Defender,Left-Back
+1220464,Lukas Zuccarello,Brazil,Brazil,2006-12-02 00:00:00,Midfield,Attacking Midfield
+1220467,Breno Vereza,,Brazil,2007-09-03 00:00:00,Defender,Right-Back
+1220468,Luiz Gustavo,Brazil,Brazil,2006-04-12 00:00:00,Defender,Centre-Back
+1220612,Wendel Passos,,Brazil,2006-02-28 00:00:00,Midfield,Defensive Midfield
+1220614,Ruan Pablo,Brazil,Brazil,2008-07-23 00:00:00,Attack,Left Winger
+1220787,Douglas Telles,Brazil,Brazil,2007-06-01 00:00:00,Attack,Right Winger
+1221317,Riquelme,Brazil,Brazil,2006-08-13 00:00:00,Midfield,Attacking Midfield
+1221390,Rafael Coutinho,Brazil,Brazil,2006-03-24 00:00:00,Midfield,Central Midfield
+1221660,Walace Falcão,Brazil,Brazil,2005-03-07 00:00:00,Defender,Centre-Back
+1221747,Luis Osorio,Brazil,Brazil,2006-09-06 00:00:00,Defender,Centre-Back
+1221818,André,Brazil,Brazil,2006-06-20 00:00:00,Midfield,Central Midfield
+1222308,Davi Gomes,Brazil,Brazil,2005-06-06 00:00:00,Attack,Left Winger
+1222581,Kauã Branco,Brazil,Brazil,2006-05-04 00:00:00,Defender,Centre-Back
+1222625,Kauan Lindes,Brazil,Brazil,2003-11-28 00:00:00,Midfield,Attacking Midfield
+1222762,Lucas Lohan,,Brazil,2006-07-10 00:00:00,Midfield,Defensive Midfield
+1223221,Igão,Brazil,Brazil,2007-08-19 00:00:00,Defender,Centre-Back
+1223634,Davi,Brazil,Brazil,2005-03-23 00:00:00,Goalkeeper,Goalkeeper
+1223685,João Alves,Brazil,Brazil,2005-03-29 00:00:00,Midfield,Central Midfield
+1223728,Cauê Nascimento,Brazil,Brazil,2006-12-13 00:00:00,Defender,Left-Back
+1223828,Luis Miguel,,Brazil,2005-02-04 00:00:00,Attack,Left Winger
+1223829,Edenilson,,Brazil,2005-06-17 00:00:00,Defender,Centre-Back
+1223831,Andrei,,Brazil,2005-04-30 00:00:00,Defender,Centre-Back
+1223832,Davi Barbosa,,Brazil,2006-03-02 00:00:00,Goalkeeper,Goalkeeper
+1223833,Pablo,Brazil,Brazil,2006-07-01 00:00:00,Defender,Left-Back
+1223983,Brayan,,Brazil,2006-02-03 00:00:00,Attack,Centre-Forward
+1224014,Marlon Santos,Brazil,Brazil,2005-01-11 00:00:00,Attack,Centre-Forward
+1225115,Felype,Brazil,Brazil,2005-12-01 00:00:00,Defender,Centre-Back
+1225755,Diego Tarzia,Argentina,Argentina,2003-04-26 00:00:00,Attack,Left Winger
+1226334,Rafael Pinna,Brazil,Brazil,2007-09-04 00:00:00,Attack,Centre-Forward
+1226703,Guilherme Gomes,Brazil,Brazil,2006-02-02 00:00:00,Midfield,Attacking Midfield
+1228194,Álvaro Montoro,Argentina,Argentina,2007-04-17 00:00:00,Attack,Left Winger
+1228661,Gabriel Mec,Brazil,Brazil,2008-04-11 00:00:00,Midfield,Attacking Midfield
+1229317,Kauan Lima,Brazil,Brazil,2007-02-14 00:00:00,Goalkeeper,Goalkeeper
+1232718,Bruno,,Brazil,2007-04-05 00:00:00,Midfield,Central Midfield
+1233473,Arthur Dias,Brazil,Brazil,2007-04-10 00:00:00,Defender,Centre-Back
+1241022,Román Gómez,Argentina,Argentina,2004-07-14 00:00:00,Defender,Right-Back
+1253807,Luis Benedetti,Brazil,Brazil,2006-06-07 00:00:00,Defender,Centre-Back
+1253814,Kaique Kenji,Brazil,Brazil,2006-01-29 00:00:00,Attack,Left Winger
+1253844,Vinicius Lira,,Brazil,2007-10-12 00:00:00,Defender,Left-Back
+1253921,Luis Otávio,Brazil,Brazil,2007-04-12 00:00:00,Midfield,Defensive Midfield
+1253924,Pedro Kauã,Brazil,Brazil,2006-03-29 00:00:00,Defender,Centre-Back
+1253926,Bernardo Zortea,Brazil,Brazil,2007-03-21 00:00:00,Midfield,Defensive Midfield
+1253927,Pedro Gabriel,Brazil,Brazil,2007-06-06 00:00:00,Defender,Left-Back
+1254082,Fredi Gomes,Brazil,Brazil,2006-05-23 00:00:00,Defender,Centre-Back
+1255012,David Martins,Brazil,Brazil,2007-09-15 00:00:00,Midfield,Attacking Midfield
+1255323,Cristovam,,Brazil,2006-02-08 00:00:00,Defender,Centre-Back
+1256755,João Ananias,Brazil,Brazil,2007-02-12 00:00:00,Defender,Centre-Back
+1257132,Dieguinho,Brazil,Brazil,2007-09-16 00:00:00,Attack,Right Winger
+1257133,Gui Negão,Brazil,Brazil,2007-02-06 00:00:00,Attack,Centre-Forward
+1259705,Bernardo Jacob,Brazil,Brazil,2006-02-28 00:00:00,Midfield,Defensive Midfield
+1260202,Roger,Brazil,Brazil,2008-04-29 00:00:00,Attack,Right Winger
+1268048,Luis Pacheco,Brazil,Brazil,2008-02-02 00:00:00,Midfield,Defensive Midfield
+1269378,Lucca,Brazil,Brazil,2007-06-14 00:00:00,Attack,Left Winger
+1275068,Kauã Prates,Brazil,Brazil,2008-08-12 00:00:00,Defender,Left-Back
+1275071,Cauan Baptistella,Italy,Italy,2007-10-30 00:00:00,Midfield,Attacking Midfield
+1279322,Lucas Emanoel,Brazil,Brazil,2006-07-14 00:00:00,Midfield,Attacking Midfield
+1279908,Wallace Davi,Brazil,Brazil,2007-05-10 00:00:00,Midfield,Defensive Midfield
+1279930,Bruno Lopes,Brazil,Brazil,2007-07-25 00:00:00,Attack,Centre-Forward
+1284051,Cauã Zappelini,Brazil,Brazil,2007-03-26 00:00:00,Midfield,Attacking Midfield
+1284052,Marquinhos,Brazil,Brazil,2007-02-15 00:00:00,Midfield,Defensive Midfield
+1285798,Tiaguinho,Brazil,Brazil,2008-02-02 00:00:00,Midfield,Central Midfield
+1297910,Rayan Lelis,Brazil,Brazil,2007-01-19 00:00:00,Attack,Right Winger
+1311456,Ryan Augusto,,Brazil,2007-09-04 00:00:00,Defender,Right-Back
+1312046,Benjamin,Ghana,Ghana,2006-05-29 00:00:00,Midfield,Defensive Midfield
+1321884,Joshua,Brazil,Brazil,2007-05-26 00:00:00,Midfield,Attacking Midfield
+1328021,Dell,Brazil,Brazil,2008-06-09 00:00:00,Attack,Centre-Forward
+1332141,Pablo,Brazil,Brazil,2007-04-12 00:00:00,Midfield,Defensive Midfield
+1339551,Índio,Brazil,Brazil,2008-04-03 00:00:00,Midfield,Central Midfield
+1339559,Wesley Natã,Brazil,Brazil,2008-04-18 00:00:00,Attack,Left Winger
+1344099,João Marcelo,Brazil,Brazil,2005-04-15 00:00:00,Attack,Centre-Forward
+1355258,Riquelme Avellar,Brazil,Brazil,2006-03-08 00:00:00,Defender,Left-Back
+1355262,JV Fonseca,,Brazil,2005-05-29 00:00:00,Defender,Right-Back
+1355268,Luis Eduardo,Brazil,Brazil,2008-01-16 00:00:00,Defender,Centre-Back
+1355277,Tetê,Brazil,Brazil,2007-04-14 00:00:00,Attack,Left Winger
+1355333,Dedezinho,,Brazil,2006-03-09 00:00:00,Midfield,Central Midfield
+1355364,Vagno,Brazil,Brazil,2007-09-26 00:00:00,Defender,Left-Back
+1355365,Keven Samuel,Brazil,Brazil,2007-01-26 00:00:00,Attack,Centre-Forward
+1355385,Robinho Junior,Brazil,Brazil,2007-12-17 00:00:00,Attack,Right Winger
+1355429,Raykkonen,Brazil,Brazil,2008-07-13 00:00:00,Attack,Centre-Forward
+1355484,Kauã Pascini,Brazil,Brazil,2008-03-05 00:00:00,Defender,Left-Back
+1355486,Vitão,Brazil,Brazil,2008-03-04 00:00:00,Defender,Centre-Back
+1355835,Pedro Fachinetti,,Brazil,2007-12-07 00:00:00,Defender,Centre-Back
+1355836,Lucas Vieira,Brazil,Brazil,2007-03-08 00:00:00,Midfield,Defensive Midfield
+1355838,João Camargo,,Brazil,2007-04-12 00:00:00,Attack,Centre-Forward
+1355839,Wanderson Jr,,Brazil,2007-10-17 00:00:00,Defender,Right-Back
+1360805,Ramires,Brazil,Brazil,2006-03-21 00:00:00,Defender,Left-Back
+1360833,Caio Valle,Brazil,Brazil,2007-10-11 00:00:00,Midfield,Attacking Midfield
+1362167,Kauan,,Brazil,2007-03-15 00:00:00,Defender,Centre-Back
+1362170,Gean,,Brazil,2007-06-11 00:00:00,Defender,Right-Back
+1362460,João Victor,Brazil,Brazil,2007-07-27 00:00:00,Missing,
+1362701,Pedro Ferreira,Brazil,Brazil,2007-04-24 00:00:00,Midfield,Attacking Midfield
+1363174,Cauã Berrío,,Brazil,2007-03-31 00:00:00,Defender,Right-Back
+1363404,Johnny Góes,,Brazil,2007-03-27 00:00:00,Defender,Centre-Back
+1363516,Gabriel Abdias,Brazil,Brazil,2006-06-19 00:00:00,Defender,Left-Back
+1364573,Huguinho,Brazil,Brazil,2007-06-04 00:00:00,Midfield,Defensive Midfield
+1364577,Andrey Fernandes,Brazil,Brazil,2008-02-05 00:00:00,Attack,Centre-Forward
+1365061,Cauã Soares,Brazil,Brazil,2008-06-30 00:00:00,Attack,Second Striker
+1365895,Jefinho,Brazil,Brazil,2006-08-15 00:00:00,Midfield,Attacking Midfield
+1365896,Adriel,,Brazil,2006-07-12 00:00:00,Midfield,Defensive Midfield
+1365897,Zé Lucas,Brazil,Brazil,2008-03-23 00:00:00,Midfield,Defensive Midfield
+1365898,Rafinha,,Brazil,2006-04-17 00:00:00,Defender,Centre-Back
+1366040,Riquelme,Brazil,Brazil,2007-01-03 00:00:00,Defender,Centre-Back
+1370310,João Vitor,,Brazil,2007-01-03 00:00:00,Defender,Right-Back
+1370606,Léo Nannetti,,Brazil,2007-08-21 00:00:00,Goalkeeper,Goalkeeper
+1376049,Luiz Felipe,,Brazil,2008-02-08 00:00:00,Midfield,Defensive Midfield
+1380266,Heittor,Brazil,Brazil,2007-09-18 00:00:00,Attack,Centre-Forward
+1383406,Gabriel Veneno,Brazil,Brazil,2009-07-16 00:00:00,Attack,Right Winger
+1383716,Djhordney,Brazil,Brazil,2007-06-17 00:00:00,Midfield,Central Midfield
+1387007,Nicolas,Brazil,Brazil,2007-04-08 00:00:00,Defender,Left-Back
+1388409,Kauã Moraes,Brazil,Brazil,2006-09-29 00:00:00,Defender,Right-Back
+1393375,Yago Melo,Brazil,Brazil,2007-02-06 00:00:00,Defender,Centre-Back
+1410674,Mamady Cissé,Guinea,Guinea,2007-07-01 00:00:00,Midfield,Central Midfield
+1412424,Vitor Lamounier,Brazil,Brazil,2007-10-18 00:00:00,Goalkeeper,Goalkeeper
+1416506,Cléber Lucas,,Brazil,2007-02-22 00:00:00,Goalkeeper,Goalkeeper
+1420525,Lyan Araujo,,Brazil,2009-02-17 00:00:00,Missing,
+1423021,Kauê Furquim,Brazil,Brazil,2009-02-27 00:00:00,Attack,Right Winger
+1423022,Diego Minete,Brazil,Brazil,2009-01-27 00:00:00,Attack,Centre-Forward
+1426996,Mosquito,,Brazil,2008-04-25 00:00:00,Missing,
+1427404,Kauan Vitor,Brazil,Brazil,2006-06-15 00:00:00,Defender,Left-Back
+1446971,Gabriel Menegon,Brazil,Brazil,2008-10-14 00:00:00,Goalkeeper,Goalkeeper
+1459871,Victor Hugo,Brazil,Brazil,2008-12-12 00:00:00,Defender,Left-Back
+1464878,Kadir Barría,Panama,Panama,2007-07-18 00:00:00,Attack,Centre-Forward
+1470544,João Scatolin,Brazil,Brazil,2008-05-18 00:00:00,Missing,
+1471677,Alisson,Brazil,Brazil,2008-07-31 00:00:00,Defender,Left-Back
+1488557,Gabriel Werneck,Brazil,Brazil,2009-02-14 00:00:00,Goalkeeper,Goalkeeper
+1488788,Gui Amorim,,Brazil,2008-01-15 00:00:00,Midfield,Attacking Midfield
+1500420,Bruninho,Brazil,Brazil,2008-08-16 00:00:00,Attack,Right Winger
+1519143,Anderson Pato,Brazil,Brazil,2002-09-28 00:00:00,Attack,Left Winger

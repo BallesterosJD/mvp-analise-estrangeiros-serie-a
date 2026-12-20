@@ -1,0 +1,8 @@
+Fonte: https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/
+Projeto: https://github.com/dcaribou/transfermarkt-datasets (CC0-1.0)
+Extraído em: 2026-12-20
+Filtro: competition_id = BRA1, ano da partida em 2025, 2026
+
+serie_historica_mvp1.csv
+Fonte: percentuais anuais publicados em https://github.com/BallesterosJD/Estudo-estrangeiros (README, seção Análise de Dados)
+Dados de origem: FBref (https://fbref.com); somente resultados agregados, sem os dados brutos
